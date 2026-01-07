@@ -200,7 +200,7 @@ dist:
   script:
     - *environment_information
     - *setup_procedure
-    - meson dist -C _build
+    - meson dist -C _build --include-subprojects
   artifacts:
     expose_as: 'Tarball'
     paths:
