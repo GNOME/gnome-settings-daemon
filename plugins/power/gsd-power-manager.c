@@ -1791,6 +1791,11 @@ kbd_backlight_dim (GsdPowerManager *manager,
 
         now = manager->kbd_brightness_now;
         max = manager->kbd_brightness_max;
+
+        /* UPower reports a maximum of 0 when there is no keyboard backlight */
+        if (max <= 0)
+                return TRUE;
+
         idle = PERCENTAGE_TO_ABS (0, max, idle_percentage);
         if (idle > now) {
                 g_debug ("kbd brightness already now %i/%i, so "
@@ -2569,6 +2574,13 @@ power_keyboard_proxy_ready_cb (GObject             *source_object,
 
         g_variant_get (k_now, "(i)", &manager->kbd_brightness_now);
         g_variant_get (k_max, "(i)", &manager->kbd_brightness_max);
+
+        /* UPower reports a maximum of 0 when there is no keyboard backlight,
+         * keep the "-1/no keyboard backlight available" default in that case */
+        if (manager->kbd_brightness_max <= 0) {
+                g_debug ("No keyboard backlight available");
+                goto out;
+        }
 
         /* set brightness to max if not currently set so is something
          * sensible */
