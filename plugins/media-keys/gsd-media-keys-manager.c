@@ -433,6 +433,9 @@ ungrab_accelerators_complete (GObject      *object,
                                                                 &success, result, &error)) {
                 g_warning ("Failed to ungrab accelerators: %s", error->message);
 
+                if (data->cancelled)
+                        return;
+
                 if (g_error_matches (error, G_DBUS_ERROR, G_DBUS_ERROR_UNKNOWN_METHOD)) {
                         keys_sync_queue (data->manager, FALSE, TRUE);
                         return;
@@ -479,6 +482,9 @@ grab_accelerators_complete (GObject      *object,
         if (!shell_key_grabber_call_grab_accelerators_finish (SHELL_KEY_GRABBER (object),
                                                               &actions, result, &error)) {
                 g_warning ("Failed to grab accelerators: %s", error->message);
+
+                if (data->cancelled)
+                        return;
 
                 if (g_error_matches (error, G_DBUS_ERROR, G_DBUS_ERROR_UNKNOWN_METHOD)) {
                         keys_sync_queue (data->manager, FALSE, TRUE);
@@ -3120,6 +3126,10 @@ gsd_media_keys_manager_shutdown (GApplication *app)
                 }
 
                 keys_sync_start (manager);
+
+                /* Don't retry or continue syncing after shutdown. */
+                if (priv->keys_sync_data)
+                        priv->keys_sync_data->cancelled = TRUE;
 
                 g_clear_pointer (&priv->keys, g_ptr_array_unref);
         }
