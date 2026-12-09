@@ -108,7 +108,7 @@ timeout_by_test = {
   # Takes very long because of SCREENSAVER_TIMEOUT_BLANK
   'Screensaver': 180,
   # Takes a long time because we wait for idle in multiple tests
-  'Unidle': 150
+  'Unidle': 180
 }
 
 foreach test : tests
