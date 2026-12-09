@@ -1155,6 +1155,8 @@ gsd_usb_protection_manager_shutdown (GApplication *app)
         g_clear_object (&manager->usb_protection_devices);
         g_clear_object (&manager->usb_protection_policy);
         g_clear_object (&manager->screensaver_proxy);
+        if (manager->session_proxy)
+                g_signal_handlers_disconnect_by_data (manager->session_proxy, manager);
         g_clear_object (&manager->session_proxy);
 
         G_APPLICATION_CLASS (gsd_usb_protection_manager_parent_class)->shutdown (app);
