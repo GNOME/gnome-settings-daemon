@@ -25,6 +25,7 @@ struct _GsdApplicationPrivate
 {
         GSettings *sound_settings;
         ca_context *ca;
+        gboolean pre_shutdown_called;
 };
 
 G_DEFINE_TYPE_WITH_PRIVATE (GsdApplication, gsd_application, G_TYPE_APPLICATION)
@@ -66,6 +67,14 @@ gsd_application_init (GsdApplication *app)
 void
 gsd_application_pre_shutdown (GsdApplication *app)
 {
+	GsdApplicationPrivate *priv =
+		gsd_application_get_instance_private (app);
+
+	if (priv->pre_shutdown_called)
+		return;
+
+	priv->pre_shutdown_called = TRUE;
+
 	GSD_APPLICATION_GET_CLASS (app)->pre_shutdown (app);
 }
 
