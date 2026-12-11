@@ -241,3 +241,43 @@ static void
 gsd_lss_source_file_init (GsdLssSourceFile *self)
 {
 }
+
+/**
+ * GsdLssSourceMonitors:
+ *
+ * The user's monitors.xml, to be applied at the login screen. Collection and
+ * watching are inherited; the concrete type lets backends identify the
+ * monitors payload.
+ */
+struct _GsdLssSourceMonitors
+{
+  GsdLssSourceFile parent_instance;
+};
+
+G_DEFINE_TYPE (GsdLssSourceMonitors, gsd_lss_source_monitors, GSD_TYPE_LSS_SOURCE_FILE)
+
+static void
+gsd_lss_source_monitors_class_init (GsdLssSourceMonitorsClass *klass)
+{
+}
+
+static void
+gsd_lss_source_monitors_init (GsdLssSourceMonitors *self)
+{
+}
+
+/**
+ * gsd_lss_source_monitors_new:
+ * @path: path to the user's monitors.xml
+ *
+ * Returns: (transfer full): a new monitors source
+ */
+GsdLssSourceMonitors *
+gsd_lss_source_monitors_new (const char *path)
+{
+  g_return_val_if_fail (path != NULL, NULL);
+
+  return g_object_new (GSD_TYPE_LSS_SOURCE_MONITORS,
+                       "path", path,
+                       NULL);
+}

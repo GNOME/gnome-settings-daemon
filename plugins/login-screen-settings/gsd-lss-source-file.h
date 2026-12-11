@@ -19,4 +19,10 @@ struct _GsdLssSourceFileClass
   GsdLssSourceClass parent_class;
 };
 
+#define GSD_TYPE_LSS_SOURCE_MONITORS (gsd_lss_source_monitors_get_type ())
+G_DECLARE_FINAL_TYPE (GsdLssSourceMonitors, gsd_lss_source_monitors,
+                      GSD, LSS_SOURCE_MONITORS, GsdLssSourceFile)
+
+GsdLssSourceMonitors *gsd_lss_source_monitors_new (const char *path);
+
 G_END_DECLS
