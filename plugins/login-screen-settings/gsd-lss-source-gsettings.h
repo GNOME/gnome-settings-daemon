@@ -19,4 +19,16 @@ struct _GsdLssSourceGSettingsClass
   GsdLssSourceClass parent_class;
 };
 
+#define GSD_TYPE_LSS_SOURCE_USER (gsd_lss_source_user_get_type ())
+G_DECLARE_FINAL_TYPE (GsdLssSourceUser, gsd_lss_source_user,
+                      GSD, LSS_SOURCE_USER, GsdLssSourceGSettings)
+
+GsdLssSourceUser *gsd_lss_source_user_new (GHashTable *exposed_settings);
+
+#define GSD_TYPE_LSS_SOURCE_MERGE (gsd_lss_source_merge_get_type ())
+G_DECLARE_FINAL_TYPE (GsdLssSourceMerge, gsd_lss_source_merge,
+                      GSD, LSS_SOURCE_MERGE, GsdLssSourceGSettings)
+
+GsdLssSourceMerge *gsd_lss_source_merge_new (GHashTable *exposed_settings);
+
 G_END_DECLS
