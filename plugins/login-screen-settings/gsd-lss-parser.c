@@ -33,6 +33,7 @@ typedef struct
   char *schema_id;
   char *key_name;
   char *found_strategy;
+  char *max_text;
   uint32_t n_exposes;
 } ParserData;
 
@@ -94,6 +95,7 @@ clear_key_data (ParserData *data)
 {
   g_clear_pointer (&data->key_name, g_free);
   g_clear_pointer (&data->found_strategy, g_free);
+  g_clear_pointer (&data->max_text, g_free);
   data->n_exposes = 0;
 }
 
@@ -172,6 +174,30 @@ add_exposed_key (ParserData *data)
       return;
     }
 
+  /* Verify max is a valid value for the key type if specified. */
+  if (data->max_text != NULL)
+    {
+      g_autoptr(GVariant) max = NULL;
+      g_autoptr(GError) error = NULL;
+
+      if (!is_numeric_type (type))
+        {
+          g_warning ("Ignoring exposure for '%s::%s': max requires a numeric type",
+                     data->schema_id, data->key_name);
+          return;
+        }
+
+      max = g_variant_parse (type, data->max_text, NULL, NULL, &error);
+      if (max == NULL || !g_variant_is_of_type (max, type))
+        {
+          g_warning ("Ignoring exposure for '%s::%s': invalid max for type '%s': %s",
+                     data->schema_id, data->key_name,
+                     g_variant_type_peek_string (type),
+                     error != NULL ? error->message : "type does not match key");
+          return;
+        }
+    }
+
   keys = ensure_exposed_keys (data->settings, data->schema_id);
   g_ptr_array_add (keys, g_strdup (data->key_name));
 }
@@ -229,6 +255,9 @@ start_element_cb (GMarkupParseContext  *context,
       data->found_strategy = g_strdup (get_attribute (attribute_names,
                                                       attribute_values,
                                                       "strategy"));
+      data->max_text = g_strdup (get_attribute (attribute_names,
+                                                attribute_values,
+                                                "max"));
     }
 }
 
