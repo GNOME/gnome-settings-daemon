@@ -1,0 +1,43 @@
+<node>
+  <!--
+    org.gnome.SettingsDaemon.LoginScreenSettings:
+
+    AccountsService extension storing per-user settings for the GDM greeter.
+    Each property holds a complete snapshot; an empty container means that
+    the user has nothing to contribute.
+  -->
+  <interface name="org.gnome.SettingsDaemon.LoginScreenSettings">
+    <annotation name="org.freedesktop.Accounts.VendorExtension" value="true"/>
+
+    <annotation name="org.freedesktop.Accounts.Authentication.ReadAny"
+                value="org.gnome.controlcenter.user-accounts.administration"/>
+    <annotation name="org.freedesktop.Accounts.Authentication.ChangeAny"
+                value="org.gnome.controlcenter.user-accounts.administration"/>
+
+    <!--
+      Settings payload: schema ID → key name → value.
+    -->
+
+    <!--
+      UserSettings:
+
+      Non-default settings applied when this user is selected.
+    -->
+    <property name="UserSettings" type="a{sa{sv}}" access="readwrite"/>
+
+    <!--
+      MergeSettings:
+
+      Non-default settings contributed to the merge across all users.
+    -->
+    <property name="MergeSettings" type="a{sa{sv}}" access="readwrite"/>
+
+    <!--
+      Monitors:
+
+      Raw monitors.xml bytes applied when this user is selected.
+    -->
+    <property name="Monitors" type="ay" access="readwrite"/>
+
+  </interface>
+</node>
