@@ -228,3 +228,89 @@ gsd_lss_source_gsettings_init (GsdLssSourceGSettings *self)
   priv->settings = g_hash_table_new_full (g_str_hash, g_str_equal,
                                           g_free, g_object_unref);
 }
+
+/**
+ * GsdLssSourceUser:
+ *
+ * Settings exposed with the "user" strategy, to be applied for the selected
+ * user at the login screen. Collection and watching are inherited; the
+ * concrete type lets backends identify the user settings payload.
+ */
+struct _GsdLssSourceUser
+{
+  GsdLssSourceGSettings parent_instance;
+};
+
+G_DEFINE_TYPE (GsdLssSourceUser, gsd_lss_source_user, GSD_TYPE_LSS_SOURCE_GSETTINGS)
+
+static void
+gsd_lss_source_user_class_init (GsdLssSourceUserClass *klass)
+{
+}
+
+static void
+gsd_lss_source_user_init (GsdLssSourceUser *self)
+{
+}
+
+/**
+ * gsd_lss_source_user_new:
+ * @exposed_settings: (transfer none): parser key names filtered by "user"
+ *
+ * The source retains a reference to @exposed_settings. The table must not
+ * be modified afterwards.
+ *
+ * Returns: (transfer full): a new user settings source
+ */
+GsdLssSourceUser *
+gsd_lss_source_user_new (GHashTable *exposed_settings)
+{
+  g_return_val_if_fail (exposed_settings != NULL, NULL);
+
+  return g_object_new (GSD_TYPE_LSS_SOURCE_USER,
+                       "exposed-settings", exposed_settings,
+                       NULL);
+}
+
+/**
+ * GsdLssSourceMerge:
+ *
+ * Settings exposed with the "merge" strategy, to be merged across users by
+ * GDM. Collection and watching are inherited; the concrete type lets
+ * backends identify the merge settings payload.
+ */
+struct _GsdLssSourceMerge
+{
+  GsdLssSourceGSettings parent_instance;
+};
+
+G_DEFINE_TYPE (GsdLssSourceMerge, gsd_lss_source_merge, GSD_TYPE_LSS_SOURCE_GSETTINGS)
+
+static void
+gsd_lss_source_merge_class_init (GsdLssSourceMergeClass *klass)
+{
+}
+
+static void
+gsd_lss_source_merge_init (GsdLssSourceMerge *self)
+{
+}
+
+/**
+ * gsd_lss_source_merge_new:
+ * @exposed_settings: (transfer none): parser key names filtered by "merge"
+ *
+ * The source retains a reference to @exposed_settings. The table must not
+ * be modified afterwards.
+ *
+ * Returns: (transfer full): a new merge settings source
+ */
+GsdLssSourceMerge *
+gsd_lss_source_merge_new (GHashTable *exposed_settings)
+{
+  g_return_val_if_fail (exposed_settings != NULL, NULL);
+
+  return g_object_new (GSD_TYPE_LSS_SOURCE_MERGE,
+                       "exposed-settings", exposed_settings,
+                       NULL);
+}
