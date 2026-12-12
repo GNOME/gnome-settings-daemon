@@ -63,7 +63,7 @@ foreach define: set_defines
 endforeach
 
 # compiler flags
-common_flags = ['-DHAVE_CONFIG_H']
+common_flags = ['-DHAVE_CONFIG_H', '-D_GNU_SOURCE']
 compiler_flags = []
 
 if gsd_buildtype.contains('debug')
