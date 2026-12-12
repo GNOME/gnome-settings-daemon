@@ -158,6 +158,8 @@ endif
 has_timerfd_create = cc.has_function('timerfd_create')
 config_h.set10('HAVE_TIMERFD', has_timerfd_create)
 
+config_h.set10('HAVE_MEMFD_CREATE', cc.has_function('memfd_create'))
+
 # smartcard section
 enable_smartcard = get_option('smartcard')
 if enable_smartcard
