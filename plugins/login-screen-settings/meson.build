@@ -1,3 +1,10 @@
+dbus_gdm_sources = gnome.gdbus_codegen(
+  'gdm-login-screen-settings',
+  'org.gnome.DisplayManager.LoginScreenSettings.xml',
+  interface_prefix: 'org.gnome.DisplayManager.',
+  namespace: 'Gdm'
+)
+
 install_data(
   'org.gnome.SettingsDaemon.LoginScreenSettings.xml',
   install_dir: join_paths(gsd_datadir, 'dbus-1', 'interfaces')
