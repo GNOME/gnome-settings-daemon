@@ -132,6 +132,7 @@ if enable_systemd_units or enable_systemd
 endif
 
 config_h.set10('HAVE_SYSTEMD_LIB', enable_systemd or enable_elogind)
+config_h.set10('HAVE_HOMED', enable_systemd)
 
 m_dep = cc.find_library('m')
 
@@ -171,6 +172,11 @@ if enable_smartcard
   else
     smartcard_deps = dependency('gck-2')
   endif
+endif
+
+enable_login_screen_settings = get_option('login-screen-settings')
+if enable_login_screen_settings and enable_systemd
+  json_glib_dep = dependency('json-glib-1.0')
 endif
 
 enable_usb_protection = get_option('usb-protection')
@@ -289,6 +295,7 @@ output += '        cflags:                   ' + ' '.join(compiler_flags) + '\n\
 output += '        ALSA support:             ' + enable_alsa.to_string() + '\n'
 output += '        NetworkManager support:   ' + enable_network_manager.to_string() + '\n'
 output += '        Smartcard support:        ' + enable_smartcard.to_string() + '\n'
+output += '        Login screen settings:    ' + enable_login_screen_settings.to_string() + '\n'
 output += '        USB Protection support:   ' + enable_usb_protection.to_string() + '\n'
 output += '        Cups support:             ' + enable_cups.to_string() + '\n'
 output += '        RFKill support:           ' + enable_rfkill.to_string() + '\n'
