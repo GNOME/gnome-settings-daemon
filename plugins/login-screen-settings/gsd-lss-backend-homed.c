@@ -28,6 +28,9 @@
 #define HOMED_MANAGER_PATH  "/org/freedesktop/home1"
 #define HOMED_MANAGER_IFACE "org.freedesktop.home1.Manager"
 
+/* UpdateHomeEx() flag, not exposed by the libsystemd headers. */
+#define HOMED_UPDATE_OFFLINE (G_GUINT64_CONSTANT (1) << 0)
+
 struct _GsdLssBackendHomed
 {
   GsdLssBackend parent_instance;
@@ -503,7 +506,7 @@ publish_in_thread (GTask        *task,
                                                     g_variant_new ("(s@a{sh}t)",
                                                                    json,
                                                                    g_steal_pointer (&blobs),
-                                                                   (uint64_t) 0),
+                                                                   HOMED_UPDATE_OFFLINE),
                                                     G_DBUS_CALL_FLAGS_NONE,
                                                     -1,
                                                     fds,
