@@ -125,7 +125,7 @@ if enable_systemd_units or enable_systemd
   systemd_dep = dependency('systemd', version: '>= 243', required: false)
   systemd_userunitdir = systemd_dep.get_variable(pkgconfig: 'systemduserunitdir',
                                                  pkgconfig_define: ['prefix', gsd_prefix],
-                                                 default_value: gsd_prefix / gsd_libdir / 'systemd/user')
+                                                 default_value: gsd_prefix / 'lib/systemd/user')
 endif
 
 config_h.set10('HAVE_SYSTEMD_LIB', enable_systemd or enable_elogind)
