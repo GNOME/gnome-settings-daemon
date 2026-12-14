@@ -59,3 +59,5 @@ if enable_systemd
     install_dir: systemd_utildir / 'homed-self-modifiable-blobs.d'
   )
 endif
+
+subdir('tests')
