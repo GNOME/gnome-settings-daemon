@@ -12,31 +12,37 @@
       <description>This is the number of days after which the printer color profile is considered invalid.</description>
     </key>
     <key name="night-light-enabled" type="b">
+      <gdm:expose strategy="user"/>
       <default>false</default>
       <summary>If the night light mode is enabled</summary>
       <description>Night light mode changes the color temperature of your display when the sun has gone down or at preset times.</description>
     </key>
     <key name="night-light-temperature" type="u">
+      <gdm:expose strategy="user"/>
       <default>2700</default>
       <summary>Temperature of the display when enabled</summary>
       <description>This temperature in Kelvin is used to modify the screen tones when night light mode is enabled. Higher values are bluer, lower redder.</description>
     </key>
     <key name="night-light-schedule-automatic" type="b">
+      <gdm:expose strategy="user"/>
       <default>true</default>
       <summary>Use the sunrise and sunset</summary>
       <description>Calculate the sunrise and sunset times automatically, from the current location.</description>
     </key>
     <key name="night-light-schedule-from" type="d">
+      <gdm:expose strategy="user"/>
       <default>20.00</default>
       <summary>The start time</summary>
       <description>When “night-light-schedule-automatic” is disabled, use this start time in hours from midnight.</description>
     </key>
     <key name="night-light-schedule-to" type="d">
+      <gdm:expose strategy="user"/>
       <default>6.00</default>
       <summary>The end time</summary>
       <description>When “night-light-schedule-automatic” is disabled, use this end time in hours from midnight.</description>
     </key>
     <key name="night-light-last-coordinates" type="(dd)">
+      <gdm:expose strategy="user"/>
       <default>(91,181)</default>
       <summary>The last detected position</summary>
       <description>When location services are available this represents the last detected location. The default value is an invalid value to ensure it is always updated at startup.</description>
