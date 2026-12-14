@@ -8,6 +8,11 @@
 
 #include "gsd-lss-backend.h"
 
+#include "gsd-lss-backend-accounts-service.h"
+#if HAVE_HOMED
+#include "gsd-lss-backend-homed.h"
+#endif
+
 /**
  * GsdLssBackend:
  *
@@ -36,6 +41,123 @@ typedef struct
   GCancellable *caller_cancellable;
   gulong cancelled_id;
 } PublishData;
+
+static void
+on_accounts_service_backend_ready (GObject      *object,
+                                   GAsyncResult *result,
+                                   gpointer      user_data)
+{
+  g_autoptr(GTask) task = user_data;
+  g_autoptr(GsdLssBackendAccountsService) backend = NULL;
+  g_autoptr(GError) error = NULL;
+
+  backend = gsd_lss_backend_accounts_service_new_for_uid_finish (result, &error);
+  if (backend == NULL)
+    g_task_return_error (task, g_steal_pointer (&error));
+  else
+    g_task_return_pointer (task, g_steal_pointer (&backend), g_object_unref);
+}
+
+#if HAVE_HOMED
+static void
+on_homed_backend_ready (GObject      *object,
+                        GAsyncResult *result,
+                        gpointer      user_data)
+{
+  g_autoptr(GTask) task = user_data;
+  g_autoptr(GsdLssBackendHomed) backend = NULL;
+  g_autoptr(GError) error = NULL;
+  g_autofree char *remote_error = NULL;
+  uid_t uid = GPOINTER_TO_UINT (g_task_get_task_data (task));
+  GCancellable *cancellable;
+
+  backend = gsd_lss_backend_homed_new_for_uid_finish (result, &error);
+
+  if (g_task_return_error_if_cancelled (task))
+    return;
+
+  if (backend != NULL)
+    {
+      g_task_return_pointer (task, g_steal_pointer (&backend), g_object_unref);
+      return;
+    }
+
+  remote_error = g_dbus_error_get_remote_error (error);
+  if (!g_error_matches (error, G_DBUS_ERROR, G_DBUS_ERROR_SERVICE_UNKNOWN) &&
+      g_strcmp0 (remote_error, "org.freedesktop.home1.NoSuchHome") != 0)
+    {
+      g_task_return_error (task, g_steal_pointer (&error));
+      return;
+    }
+
+  cancellable = g_task_get_cancellable (task);
+  gsd_lss_backend_accounts_service_new_for_uid_async (uid,
+                                                      cancellable,
+                                                      on_accounts_service_backend_ready,
+                                                      g_steal_pointer (&task));
+}
+#endif
+
+/**
+ * gsd_lss_backend_new_for_uid_async:
+ * @uid: user whose login screen settings are to be stored
+ * @cancellable: (nullable): optional cancellation of construction
+ * @callback: (nullable): callback invoked when construction completes
+ * @user_data: data for @callback
+ *
+ * Tries homed first, falling back to AccountsService only if homed reports
+ * org.freedesktop.home1.NoSuchHome or org.freedesktop.DBus.Error.ServiceUnknown.
+ * All other errors are propagated without trying AccountsService.
+ * When built without homed support, uses AccountsService directly.
+ */
+void
+gsd_lss_backend_new_for_uid_async (uid_t                uid,
+                                   GCancellable        *cancellable,
+                                   GAsyncReadyCallback  callback,
+                                   gpointer             user_data)
+{
+  g_autoptr(GTask) task = NULL;
+
+  g_return_if_fail (cancellable == NULL || G_IS_CANCELLABLE (cancellable));
+
+  task = g_task_new (NULL, cancellable, callback, user_data);
+  g_task_set_source_tag (task, gsd_lss_backend_new_for_uid_async);
+  g_task_set_task_data (task, GUINT_TO_POINTER (uid), NULL);
+
+  if (g_task_return_error_if_cancelled (task))
+    return;
+
+#if HAVE_HOMED
+  gsd_lss_backend_homed_new_for_uid_async (uid,
+                                           cancellable,
+                                           on_homed_backend_ready,
+                                           g_steal_pointer (&task));
+#else
+  gsd_lss_backend_accounts_service_new_for_uid_async (uid,
+                                                      cancellable,
+                                                      on_accounts_service_backend_ready,
+                                                      g_steal_pointer (&task));
+#endif
+}
+
+/**
+ * gsd_lss_backend_new_for_uid_finish:
+ * @result: result of gsd_lss_backend_new_for_uid_async()
+ * @error: return location for an error
+ *
+ * Returns: (transfer full): the backend, or %NULL on error or cancellation
+ */
+GsdLssBackend *
+gsd_lss_backend_new_for_uid_finish (GAsyncResult  *result,
+                                    GError       **error)
+{
+  g_return_val_if_fail (g_task_is_valid (result, NULL), NULL);
+  g_return_val_if_fail (g_async_result_is_tagged (result,
+                        gsd_lss_backend_new_for_uid_async), NULL);
+  g_return_val_if_fail (error == NULL || *error == NULL, NULL);
+
+  return g_task_propagate_pointer (G_TASK (result), error);
+}
 
 static void
 publish_data_free (PublishData *data)

@@ -31,6 +31,14 @@ struct _GsdLssBackendClass
                              GError         **error);
 };
 
+void gsd_lss_backend_new_for_uid_async (uid_t                uid,
+                                        GCancellable        *cancellable,
+                                        GAsyncReadyCallback  callback,
+                                        gpointer             user_data);
+
+GsdLssBackend *gsd_lss_backend_new_for_uid_finish (GAsyncResult  *result,
+                                                   GError       **error);
+
 void gsd_lss_backend_publish_async (GsdLssBackend       *self,
                                     GsdLssSource        *source,
                                     GCancellable        *cancellable,
