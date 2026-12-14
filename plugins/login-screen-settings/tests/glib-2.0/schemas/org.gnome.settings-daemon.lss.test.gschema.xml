@@ -1,0 +1,15 @@
+<schemalist>
+  <schema id="org.gnome.settings-daemon.lss.test" path="/org/gnome/settings-daemon/lss/test/">
+    <key name="text" type="s">
+      <default>''</default>
+      <gdm:expose strategy="user"/>
+    </key>
+    <key name="timeout" type="u">
+      <default>300</default>
+      <gdm:expose strategy="merge" max="0"/>
+    </key>
+    <key name="unexposed" type="b">
+      <default>false</default>
+    </key>
+  </schema>
+</schemalist>
