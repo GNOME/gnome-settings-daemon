@@ -8,3 +8,10 @@ install_symlink(
   install_dir: join_paths(gsd_datadir, 'accountsservice', 'interfaces'),
   pointing_to: '../../dbus-1/interfaces/org.gnome.SettingsDaemon.LoginScreenSettings.xml'
 )
+
+if enable_systemd
+  install_data(
+    '50-gnome-settings-daemon.conf',
+    install_dir: systemd_utildir / 'homed.conf.d'
+  )
+endif
