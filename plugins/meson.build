@@ -5,6 +5,7 @@ all_plugins = [
     ['power', 'Power', 'GNOME power management'],
     ['housekeeping', 'Housekeeping', 'GNOME maintenance of expirable data'],
     ['keyboard', 'Keyboard', 'GNOME keyboard configuration'],
+    ['login-screen-settings', 'LoginScreenSettings', 'GNOME login screen settings'],
     ['media-keys', 'MediaKeys', 'GNOME keyboard shortcuts'],
     ['screensaver-proxy', 'ScreensaverProxy', 'GNOME FreeDesktop screensaver'],
     ['sharing', 'Sharing', 'GNOME file sharing'],
@@ -18,6 +19,10 @@ all_plugins = [
 ]
 
 disabled_plugins = []
+
+if not enable_login_screen_settings
+    disabled_plugins += ['login-screen-settings']
+endif
 
 if not enable_xsettings
     disabled_plugins += ['xsettings']
