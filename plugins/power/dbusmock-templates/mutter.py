@@ -22,6 +22,57 @@ MAIN_IFACE = 'org.gnome.Mutter.DisplayConfig'
 MOCK_IFACE = 'org.gnome.Mutter.DisplayConfig.Mock'
 SYSTEM_BUS = False
 
+IDLE_BUS_NAME = 'org.gnome.Mutter.IdleMonitor'
+IDLE_OBJ = '/org/gnome/Mutter/IdleMonitor'
+IDLE_IFACE = 'org.gnome.Mutter.IdleMonitor'
+
+
+def add_user_active_watch(self):
+    if self.fail_active_watches:
+        raise dbus.exceptions.DBusException(
+            'Simulated AddUserActiveWatch failure',
+            name='org.freedesktop.DBus.Error.Failed',
+        )
+    self.watch_serial += 1
+    self.active_watches.add(self.watch_serial)
+    return self.watch_serial
+
+
+def reset_idletime(self):
+    for watch_id in self.active_watches:
+        self.EmitSignal(IDLE_IFACE, 'WatchFired', 'u', [watch_id])
+    self.active_watches.clear()
+
+
+@dbus.service.method(MOCK_IFACE, in_signature='b', out_signature='')
+def MockEnableIdleMonitor(self, fail_active_watches):
+    # Opt in after stopping the real Mutter. Idle watches are recorded but
+    # do not fire; activity is explicitly injected through ResetIdletime.
+    self.AddObject(IDLE_OBJ, 'org.freedesktop.DBus.ObjectManager', {}, [
+        ('GetManagedObjects', '', 'a{oa{sa{sv}}}',
+         f"ret = {{'{IDLE_OBJ}/Core': {{'{IDLE_IFACE}': {{}}}}}}"),
+    ])
+    self.AddObject(IDLE_OBJ + '/Core', IDLE_IFACE, {}, [
+        ('GetIdletime', '', 't', 'ret = 0'),
+        ('AddIdleWatch', 't', 'u',
+         'self.watch_serial += 1; ret = self.watch_serial'),
+        ('AddUserActiveWatch', '', 'u', add_user_active_watch),
+        ('RemoveWatch', 'u', '', 'self.active_watches.discard(args[0])'),
+        ('ResetIdletime', '', '', reset_idletime),
+    ])
+    monitor = mockobject.objects[IDLE_OBJ + '/Core']
+    monitor.watch_serial = 0
+    monitor.active_watches = set()
+    monitor.fail_active_watches = fail_active_watches
+    self.idle_monitor_name = dbus.service.BusName(
+        IDLE_BUS_NAME, self.connection, do_not_queue=True,
+    )
+
+
+@dbus.service.method(MOCK_IFACE, in_signature='b', out_signature='')
+def MockSetActiveWatchFailure(self, fail):
+    mockobject.objects[IDLE_OBJ + '/Core'].fail_active_watches = fail
+
 
 def _wrap_in_dbus_variant(value):
     dbus_types = [

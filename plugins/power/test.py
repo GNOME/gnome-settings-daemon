@@ -309,6 +309,70 @@ class PowerPluginBase(gsdtestcase.GSDTestCase):
         self.plugin_log.check_no_line(b'TESTSUITE: Unblanked screen', wait=seconds)
 
 class PowerPluginTestScreensaver(PowerPluginBase):
+    def check_resume_after_failed_active_watch(self, temporary_unidle=False):
+        # Stop the plugin before replacing Mutter, so it cannot inherit
+        # failed in-flight calls or replay watches from the old service.
+        # Only restart it before injecting the failure, never afterwards.
+        self.stop_plugin()
+        self.stop_mutter()
+        self.obj_mockmutter.MockEnableIdleMonitor(
+            True, dbus_interface='org.gnome.Mutter.DisplayConfig.Mock'
+        )
+        self.start_plugin(os.environ | {'CANBERRA_DRIVER': 'null'})
+        self.check_plugin_log('System inhibitor fd is', 10)
+        self.obj_screensaver.SetActive(True)
+        self.check_blank(2)
+        # plugin_log contains only gsd-power output. Fail all registrations
+        # until this arrives, regardless of gnome-session's call ordering.
+        self.check_plugin_log('Simulated AddUserActiveWatch failure', 2)
+        self.obj_mockmutter.MockSetActiveWatchFailure(
+            False, dbus_interface='org.gnome.Mutter.DisplayConfig.Mock'
+        )
+
+        self.logind_obj.EmitSignal(
+            '', 'PrepareForSleep', 'b', [True], dbus_interface=dbusmock.MOCK_IFACE
+        )
+        self.check_blank(2)
+
+        if temporary_unidle:
+            self.obj_screensaver.EmitSignal(
+                '', 'WakeUpScreen', '', [], dbus_interface=dbusmock.MOCK_IFACE
+            )
+            self.check_unblank(2)
+
+        self.logind_obj.EmitSignal(
+            '', 'PrepareForSleep', 'b', [False], dbus_interface=dbusmock.MOCK_IFACE
+        )
+        self.check_unblank(2)
+
+        self.obj_screensaver.SetActive(False)
+        self.check_plugin_log('Received screensaver ActiveChanged signal: 0', 2)
+        self.obj_screensaver.EmitSignal(
+            '', 'WakeUpScreen', '', [], dbus_interface=dbusmock.MOCK_IFACE
+        )
+        self.check_no_blank(gsdpowerconstants.POWER_UP_TIME_ON_AC + 2)
+        self.assertEqual(self.obj_mockmutter.Get(
+            'org.gnome.Mutter.DisplayConfig', 'PowerSaveMode',
+            dbus_interface=dbus.PROPERTIES_IFACE), 0)
+
+        # A subsequent blank must install a working user-active watch, rather
+        # than reuse the local ID of the failed registration.
+        self.obj_screensaver.SetActive(True)
+        self.check_blank(2)
+        time.sleep(0.5)
+        self.reset_idle_timer()
+        self.check_unblank(2)
+
+    def test_resume_after_failed_active_watch(self):
+        '''Resume recovers from a failed user-active watch registration.'''
+
+        self.check_resume_after_failed_active_watch()
+
+    def test_resume_during_temporary_unidle(self):
+        '''Resume cancels a pending return to the pre-suspend idle mode.'''
+
+        self.check_resume_after_failed_active_watch(temporary_unidle=True)
+
     def test_screensaver(self):
         # Note that the screensaver mock object
         # doesn't know how to get out of being active,
