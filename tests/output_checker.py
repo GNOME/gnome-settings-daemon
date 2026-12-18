@@ -95,7 +95,7 @@ class OutputChecker(object):
                 # EOF, throw error
                 if self._eof:
                     if failmsg:
-                        raise AssertionError("No further messages: " % failmsg)
+                        raise AssertionError("No further messages: %s" % failmsg)
                     else:
                         raise AssertionError('No client waiting for needle %s' % (str(needle_re)))
 
