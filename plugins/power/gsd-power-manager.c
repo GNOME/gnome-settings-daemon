@@ -2965,6 +2965,14 @@ handle_resume_actions (GsdPowerManager *manager)
         /* ensure we turn the panel back on after resume */
         enable_monitors (manager);
 
+        /* The idle time is reset on resume, which normally fires the
+         * user-active watch. Its registration may have been lost while
+         * userspace was frozen though, so don't depend on it to leave the
+         * pre-suspend idle mode. */
+        set_temporary_unidle_on_ac (manager, FALSE);
+        idle_set_mode (manager, GSD_POWER_IDLE_MODE_NORMAL);
+        clear_idle_watch (manager->idle_monitor, &manager->user_active_id);
+
         /* set up the delay again */
         inhibit_suspend (manager);
 }
