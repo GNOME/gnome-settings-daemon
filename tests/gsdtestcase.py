@@ -152,12 +152,12 @@ class GSDTestCase(DBusTestCase):
         signal.signal(signal.SIGTERM, signal.SIG_DFL)
 
     def setUp(self):
-        self.daemon_death_expected = False
+        self.plugin_death_expected = False
 
     def tearDown(self):
         # we check this at the end so that the other cleanup always happens
         daemon_running = self.daemon.poll() == None
-        self.assertTrue(daemon_running or self.daemon_death_expected, 'daemon died during the test')
+        self.assertTrue(daemon_running or self.plugin_death_expected, 'daemon died during the test')
 
         self.reset_settings(self.settings_session)
 
