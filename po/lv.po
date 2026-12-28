@@ -7,82 +7,85 @@
 # SPDX-FileCopyrightText: 2010, 2024 Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>
 # Rudolfs <rudolfs.mazurs@gmail.com>, 2011.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: lv\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-settings-daemon/iss"
-"ues/\n"
-"POT-Creation-Date: 2024-08-31 13:24+0000\n"
-"PO-Revision-Date: 2024-09-11 22:14+0300\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-settings-daemon/"
+"issues/\n"
+"POT-Creation-Date: 2026-10-13 13:26+0000\n"
+"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
-"X-Generator: Lokalize 23.08.5\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:11
+#: data/org.gnome.settings-daemon.global-shortcuts.gschema.xml.in:6
+msgid "Applications"
+msgstr "Lietotnes"
+
+#: data/org.gnome.settings-daemon.global-shortcuts.gschema.xml.in:7
+msgid "Applications that have defined global shortcuts"
+msgstr "Lietotnes, kurām definētas globālās saīsnes"
+
+#: data/org.gnome.settings-daemon.global-shortcuts.gschema.xml.in:13
+msgid "Shortcuts"
+msgstr "Saīsnes"
+
+#: data/org.gnome.settings-daemon.global-shortcuts.gschema.xml.in:14
+msgid "Keyboard shortcut definitions"
+msgstr "Tastatūras saīsņu definīcijas"
+
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:10
 msgid "Smartcard removal action"
 msgstr "Viedkartes izņemšanas darbība"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:12
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:11
 msgid ""
 "Set this to one of “none”, “lock-screen”, or “force-logout”. The action will "
 "get performed when the smartcard used for log in is removed."
 msgstr ""
-"Iestatiet šo uz “none”, “lock-screen” vai “force-logout”. Šī darbība tiks "
-"veikta, ja tiks izņemta viedkarte, kura tika izmantota, lai pieteiktos."
+"Iestatiet šo uz „none”, „lock-screen” vai „force-logout”. Darbība tiks "
+"veikta, kad tiks izņemta viedkarte, kas izmantota pierakstīšanās laikā."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:24
-msgid "Possible values are “on”, “off”, and “custom”."
-msgstr ""
-"Iespējamās vērtības ir “on” (ieslēgts), “off” (izslēgts) un “custom” "
-"(pielāgots)."
-
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:34
-msgid "Keyboard Bell Custom Filename"
-msgstr "Tastatūras zvana pielāgotais datnes nosaukums"
-
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:35
-msgid "File name of the bell sound to be played."
-msgstr "Datnes nosaukums zvana skaņai, ko atskaņot."
-
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:41
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:17
 msgid "Whether the tablet’s orientation is locked, or rotated automatically."
 msgstr "Vai planšetes orientācija ir fiksēta, vai tiek pagriezta automātiski."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:49
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:25
 msgid "Mouse button orientation"
 msgstr "Peles pogu orientācija"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:50
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:26
 msgid "Swap left and right mouse buttons for left-handed mice."
 msgstr "Apmainīt vietām kreiso un labo peles pogu kreiļu pelēm."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:54
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:131
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:30
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:107
 msgid "Single Click"
 msgstr "Viens klikšķis"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:55
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:132
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:31
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:108
 msgid ""
 "Acceleration multiplier for mouse motion. A value of -1 is the system "
 "default."
 msgstr ""
-"Paātrinātāja reizinātājs peles kustībai. Vērtība -1 nozīmē sistēmas "
+"Paātrinājuma reizinātājs peles kustībai. Vērtība -1 nozīmē sistēmas "
 "noklusējuma vērtību."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:59
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:136
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:35
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:112
 msgid "Motion Threshold"
 msgstr "Kustības slieksnis"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:60
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:137
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:36
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:113
 msgid ""
 "Distance in pixels the pointer must move before accelerated mouse motion is "
 "activated. A value of -1 is the system default."
@@ -90,141 +93,140 @@ msgstr ""
 "Attālums pikseļos, par cik ir jāpārvieto rādītājs, pirms tiek ieslēgta "
 "paātrinātā peles kustība. Vērtība -1 nozīmē sistēmas noklusējuma vērtību."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:64
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:40
 msgid "Middle button emulation"
 msgstr "Vidējās pogas emulēšana"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:65
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:41
 msgid ""
 "Enables middle mouse button emulation through simultaneous left and right "
 "button click."
 msgstr ""
-"Ieslēdz vidējās peles pogas emulēšanu, kad tiek vienlaicīgi piespiesti "
-"kreisās un labās peles pogas."
+"Ieslēdz vidējās peles pogas emulēšanu, vienlaicīgi noklikšķinot ar kreiso un "
+"labo pogu."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:69
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:45
 msgid "Double click time"
 msgstr "Dubultklikšķa laiks"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:70
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:46
 msgid "Length of a double click in milliseconds."
 msgstr "Dubultklikšķa ilgums milisekundēs."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:74
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:50
 msgid "Drag threshold"
-msgstr "Vilkšanas aizture"
+msgstr "Vilkšanas slieksnis"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:75
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:51
 msgid "Distance before a drag is started."
 msgstr "Attālums, pirms tiek sākta vilkšana."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:84
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:60
 msgid "Key Repeat Interval"
 msgstr "Taustiņu atkārtošanas intervāls"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:85
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:61
 msgid "Delay between repeats in milliseconds."
 msgstr "Aizkave starp atkārtojumiem, milisekundēs."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:89
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:65
 msgid "Initial Key Repeat Delay"
 msgstr "Sākotnējā taustiņu atkārtošanas aizkave"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:90
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:66
 msgid "Initial key repeat delay in milliseconds."
 msgstr "Sākotnējā taustiņu atkārtošanas aizkave, milisekundēs."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:94
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:70
 msgid "Remember NumLock state"
 msgstr "Atcerēties NumLock stāvokli"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:95
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:71
 msgid ""
 "When set to true, GNOME will remember the state of the NumLock LED between "
 "sessions."
 msgstr ""
-"Kad iestatīts uz PATIESS, GNOME atcerēsies NumLock LED stāvokli starp "
-"sesijām."
+"Kad iestatīts uz true, GNOME atcerēsies NumLock LED stāvokli starp sesijām."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:101
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:77
 msgid "Disable touchpad while typing"
-msgstr "Atslēgt skārienpaliktni, kamēr raksti"
+msgstr "Izslēgt skārienpaliktni rakstīšanas laikā"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:102
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:78
 msgid ""
 "Set this to TRUE if you have problems with accidentally hitting the touchpad "
 "while typing."
 msgstr ""
-"Iestatiet šo uz PATIESS ja jums ir problēmas ar nejaušu uzsišanu pa "
-"skārienpaliktni rakstīšanas laikā."
+"Iestatiet šo uz TRUE, ja rakstīšanas laikā nejauši pieskaraties "
+"skārienpaliktnim."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:106
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:82
 msgid "Enable horizontal scrolling"
 msgstr "Ieslēgt horizontālo ritināšanu"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:107
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:83
 msgid ""
 "Set this to TRUE to allow horizontal scrolling by the same method selected "
 "with the scroll_method key."
 msgstr ""
-"Iestatiet uz PATIESS, lai atļautu horizontālo ritināšanu ar tādu pat medoti "
-"kā izvēlēts ar scroll_method atslēgu."
+"Iestatiet uz TRUE, lai atļautu horizontālo ritināšanu ar to pašu metodi, kas "
+"izvēlēta ar scroll_method atslēgu."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:111
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:87
 msgid "Select the touchpad scroll method"
-msgstr "Izvēlēties skārnienpaliktņa ritināšanas metodi"
+msgstr "Izvēlēties skārienpaliktņa ritināšanas metodi"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:112
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:88
 msgid ""
 "Select the touchpad scroll method. Supported values are: “disabled”, “edge-"
 "scrolling”, “two-finger-scrolling”."
 msgstr ""
-"Izvēlēties skārnienpaliktņa ritināšanas metodi. Iespējamās vērtības ir "
-"“disabled” (izslēgts), “edge-scrolling” (malas ritināšana) un “two-finger-"
+"Izvēlēties skārienpaliktņa ritināšanas metodi. Iespējamās vērtības ir "
+"„disabled” (izslēgts), „edge-scrolling” (malas ritināšana) un „two-finger-"
 "scrolling” (divu pirkstu ritināšana)."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:116
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:92
 msgid "Enable mouse clicks with touchpad"
 msgstr "Ieslēgt peles klikšķināšanu ar skārienpaliktni"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:117
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:93
 msgid ""
 "Set this to TRUE to be able to send mouse clicks by tapping on the touchpad."
 msgstr ""
-"Iestatiet to uz “patiess”, lai varētu sūtīt peles klikšķus, uzsitot uz "
-"skārienpaliktņa."
+"Iestatiet uz TRUE, lai varētu sūtīt peles klikšķus, pieskaroties "
+"skārienpaliktnim."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:121
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:97
 msgid "Enable touchpad"
 msgstr "Ieslēgt skārienpaliktni"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:122
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:98
 msgid "Set this to TRUE to enable all touchpads."
-msgstr "Iestatiet uz PATIESS, lai ieslēgtu visus skārienpaliktņus."
+msgstr "Iestatiet uz TRUE, lai iespējotu visus skārienpaliktņus."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:126
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:102
 msgid "Touchpad button orientation"
-msgstr "Skārienpaliktņa pogu orientācija."
+msgstr "Skārienpaliktņa pogu orientācija"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:127
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:103
 msgid ""
 "Swap left and right mouse buttons for left-handed mice with “left”, “right” "
 "for right-handed, “mouse” to follow the mouse setting."
 msgstr ""
-"Apmainīt vietām labo un kreiso peles pogu kreisās rokas pelēm ar “left”, "
-"“right” labās rokas pelēm, “mouse”, lai izmantotu peles iestatījumus."
+"Iestatiet „left”, lai apmainītu vietām kreiso un labo peles pogu kreiļu "
+"pelēm, „right” — labroču pelēm, „mouse” — lai sekotu peles iestatījumam."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:141
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:117
 msgid "Natural scrolling"
 msgstr "Dabiskā ritināšana"
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:142
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:118
 msgid "Set this to TRUE to enable natural (reverse) scrolling for touchpads."
 msgstr ""
-"Iestatiet šo uz “patiess”, lai ieslēgtu dabisko (pretējo) ritināšanu "
+"Iestatiet šo uz TRUE, lai iespējotu dabisko (pretējo) ritināšanu "
 "skārienpaliktņiem."
 
-#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:149
+#: data/org.gnome.settings-daemon.peripherals.gschema.xml.in:125
 msgid "Mouse wheel emulation button. 0 to disable the feature."
 msgstr "Peles riteņa emulācijas poga. 0 izslēdz šo iespēju."
 
@@ -253,7 +255,7 @@ msgid ""
 "Enable this to restrict the Wacom tablet area to match the aspect ratio of "
 "the output."
 msgstr ""
-"Aktivējiet šo, lai ierobežotu Wacom planšetes laukumu, lai tas atbilstu "
+"Iespējojiet šo, lai ierobežotu Wacom planšetes laukumu, lai tas atbilstu "
 "izvades izmēru attiecībai."
 
 #: data/org.gnome.settings-daemon.peripherals.wacom.gschema.xml.in:25
@@ -265,8 +267,9 @@ msgid ""
 "Set this to “none”, “cw” for 90 degree clockwise, “half” for 180 degree, and "
 "“ccw” for 90 degree counterclockwise."
 msgstr ""
-"Iestatiet šo uz “none” vai “cw”, lai pagrieztu 90 grādus pa pulksteni, "
-"“half” — 180 grādus —, un “ccw” — 90 grādus pretēji pulkstenim."
+"Iestatiet šo uz „none”, „cw” — pagriezt par 90 grādiem pulksteņrādītāja "
+"virzienā, „half” — par 180 grādiem, vai „ccw” — par 90 grādiem pretēji "
+"pulksteņrādītāja virzienam."
 
 #: data/org.gnome.settings-daemon.peripherals.wacom.gschema.xml.in:30
 msgid "Wacom touch feature"
@@ -275,7 +278,7 @@ msgstr "Wacom pieskāriena iespēja"
 #: data/org.gnome.settings-daemon.peripherals.wacom.gschema.xml.in:31
 msgid "Enable this to move the cursor when the user touches the tablet."
 msgstr ""
-"Aktivējiet to, lai pārvietotu kursoru, kad lietotājs pieskaras planšetei."
+"Iespējojiet šo, lai pārvietotu kursoru, kad lietotājs pieskaras planšetei."
 
 #: data/org.gnome.settings-daemon.peripherals.wacom.gschema.xml.in:37
 msgid "Wacom stylus pressure curve"
@@ -290,7 +293,7 @@ msgstr ""
 
 #: data/org.gnome.settings-daemon.peripherals.wacom.gschema.xml.in:42
 msgid "Wacom stylus button mapping"
-msgstr "Wacom irbuļā pogu attēlojums"
+msgstr "Wacom irbuļa pogu attēlojums"
 
 #: data/org.gnome.settings-daemon.peripherals.wacom.gschema.xml.in:43
 #: data/org.gnome.settings-daemon.peripherals.wacom.gschema.xml.in:60
@@ -350,20 +353,20 @@ msgstr "Taustiņu kombinācija pielāgotajai darbībai"
 msgid ""
 "The keyboard shortcut generated when the button is pressed for custom "
 "actions."
-msgstr "Taustiņu kombinācija, kas izmanto pogu pielāgotajām darbībām."
+msgstr ""
+"Taustiņu kombinācija, ko pielāgotajām darbībām ģenerē pogas nospiešana."
 
 #: data/org.gnome.settings-daemon.peripherals.wacom.gschema.xml.in:81
 msgid "Key combinations for a touchring or touchstrip custom action"
-msgstr ""
-"Taustiņu kombinācijas skārnienriņķu un skārienjoslu pielāgotai darbībai"
+msgstr "Taustiņu kombinācijas skārienriņķu un skārienjoslu pielāgotai darbībai"
 
 #: data/org.gnome.settings-daemon.peripherals.wacom.gschema.xml.in:82
 msgid ""
 "The keyboard shortcuts generated when a touchring or touchstrip is used for "
 "custom actions (up followed by down)."
 msgstr ""
-"Taustiņu kombinācijas, kas izmanto skārienriņķi vai skārienjoslu pielāgotām "
-"darbībām (augšup, tad lejup)."
+"Taustiņu kombinācijas, ko pielāgotajām darbībām ģenerē skārienriņķa vai "
+"skārienjoslas lietošana (augšup, tad lejup)."
 
 #. Translators: This is the OLED display on an Intuos4 tablet:
 #. http://eu.shop.wacom.eu/images/articles/d9abd9f2d4d88aa0649cda97a8077e2b_8.jpg
@@ -373,7 +376,7 @@ msgstr "Pogas etiķete OLED displejam."
 
 #: data/org.gnome.settings-daemon.peripherals.wacom.gschema.xml.in:89
 msgid "Label will be rendered to OLED display belonging to the button"
-msgstr "Pogas etiķete tiks attēlota uz pogas OLED displeja."
+msgstr "Pogas etiķete tiks attēlota uz pogas OLED displeja"
 
 #: data/org.gnome.settings-daemon.plugins.color.gschema.xml.in:6
 msgid "The duration a display profile is valid"
@@ -401,15 +404,15 @@ msgstr ""
 
 #: data/org.gnome.settings-daemon.plugins.color.gschema.xml.in:16
 msgid "If the night light mode is enabled"
-msgstr "Ja ir ieslēgts nakts režīms"
+msgstr "Vai ir ieslēgts nakts gaismas režīms"
 
 #: data/org.gnome.settings-daemon.plugins.color.gschema.xml.in:17
 msgid ""
 "Night light mode changes the color temperature of your display when the sun "
 "has gone down or at preset times."
 msgstr ""
-"Nakts režīma gaisma maina displeja krāsu temperatūru, kad saule ir "
-"norietējusi vai noteiktos laikos."
+"Nakts gaismas režīms maina displeja krāsu temperatūru, kad saule ir "
+"norietējusi vai iepriekš iestatītos laikos."
 
 #: data/org.gnome.settings-daemon.plugins.color.gschema.xml.in:21
 msgid "Temperature of the display when enabled"
@@ -421,7 +424,8 @@ msgid ""
 "light mode is enabled. Higher values are bluer, lower redder."
 msgstr ""
 "Šī temperatūra kelvinos tiek izmantota, lai mainītu ekrāna toņus, kad ir "
-"ieslēgts gaismas režīms. Augstākas vērtības ir zilākas, zemākas — sarkanākas."
+"ieslēgts nakts gaismas režīms. Augstākas vērtības ir zilākas, zemākas — "
+"sarkanākas."
 
 #: data/org.gnome.settings-daemon.plugins.color.gschema.xml.in:26
 msgid "Use the sunrise and sunset"
@@ -444,8 +448,8 @@ msgid ""
 "When “night-light-schedule-automatic” is disabled, use this start time in "
 "hours from midnight."
 msgstr ""
-"Kad “night-light-schedule-automatic” ir izslēgts, izmantot šo sākuma laiku, "
-"izteiktas kā stundas pirms pusnakts."
+"Kad „night-light-schedule-automatic” ir izslēgts, izmantot šo sākuma laiku, "
+"izteiktu stundās pēc pusnakts."
 
 #: data/org.gnome.settings-daemon.plugins.color.gschema.xml.in:36
 msgid "The end time"
@@ -456,8 +460,8 @@ msgid ""
 "When “night-light-schedule-automatic” is disabled, use this end time in "
 "hours from midnight."
 msgstr ""
-"Kad “night-light-schedule-automatic” ir izslēgts, izmantot šo beigu laiku, "
-"izteiktas kā stundas pirms pusnakts."
+"Kad „night-light-schedule-automatic” ir izslēgts, izmantot šo beigu laiku, "
+"izteiktu stundās pēc pusnakts."
 
 #: data/org.gnome.settings-daemon.plugins.color.gschema.xml.in:41
 msgid "The last detected position"
@@ -482,18 +486,18 @@ msgid ""
 "A list of strings representing the plugins that are allowed to be loaded "
 "(default: “all”). This is only evaluated on startup."
 msgstr ""
-"Saraksts ar virknēm, kas reprezentē spraudņus, kurus drīkst ielādēt "
-"(noklusējuma — “all”). Tie tiek pārbaudīti tikai ielādējot."
+"Saraksts ar virknēm, kas apzīmē spraudņus, kurus drīkst ielādēt (noklusējuma "
+"vērtība — „all”). Tas tiek izvērtēts tikai startēšanas laikā."
 
 #: data/org.gnome.settings-daemon.plugins.housekeeping.gschema.xml.in:6
 msgid "Mount paths to ignore"
-msgstr "Montēšanas ceļi, kurus ignorēt"
+msgstr "Piemontēšanas ceļi, kurus ignorēt"
 
 #: data/org.gnome.settings-daemon.plugins.housekeeping.gschema.xml.in:7
 msgid "Specify a list of mount paths to ignore when they run low on space."
 msgstr ""
-"Norādiet sarakstu ar montēšanas ceļiem, kuriem neskatīties, cik atlicis "
-"brīvās vietas."
+"Norādiet sarakstu ar piemontēšanas ceļiem, kurus ignorēt, kad tajos sāk "
+"pietrūkt brīvās vietas."
 
 #: data/org.gnome.settings-daemon.plugins.housekeeping.gschema.xml.in:12
 msgid "Free percentage notify threshold"
@@ -505,20 +509,20 @@ msgid ""
 "the percentage free space drops below this, a warning will be shown."
 msgstr ""
 "Brīvās vietas slieksnis procentos pirmajam brīdinājumam par to, ka atlicis "
-"maz brīvās vietas. Brīvās vietas apjoms procentos nokritīs zem šīs vērtības, "
-"tiks rādīts brīdinājums."
+"maz brīvās vietas. Ja brīvās vietas apjoms procentos nokritīs zem šīs "
+"vērtības, tiks rādīts brīdinājums."
 
 #: data/org.gnome.settings-daemon.plugins.housekeeping.gschema.xml.in:18
 msgid "Subsequent free space percentage notify threshold"
-msgstr "Sekojošo paziņojumu slieksnis brīvās vietas procentos "
+msgstr "Nākamo paziņojumu slieksnis brīvās vietas procentos"
 
 #: data/org.gnome.settings-daemon.plugins.housekeeping.gschema.xml.in:19
 msgid ""
 "Specify the percentage that the free disk space should reduce by before "
 "issuing a subsequent warning."
 msgstr ""
-"Norādiet diska brīvās vietas samazināšanos procentos, pirms dot sekojošus "
-"brīdinājumus."
+"Norādiet, par cik procentiem jāsamazinās brīvajai vietai uz diska, pirms "
+"tiek dots nākamais brīdinājums."
 
 #: data/org.gnome.settings-daemon.plugins.housekeeping.gschema.xml.in:23
 msgid "Free space notify threshold"
@@ -541,12 +545,28 @@ msgid ""
 "Specify a time in minutes. Subsequent warnings for a volume will not appear "
 "more often than this period."
 msgstr ""
-"Norādiet laiku minūtēs. Atkārtojošies brīdinājumi netiks rādīti biežāk kā "
-"norādītajā periodā."
+"Norādiet laiku minūtēs. Atkārtoti brīdinājumi par sējumu netiks rādīti "
+"biežāk nekā reizi šajā laika posmā."
+
+#: data/org.gnome.settings-daemon.plugins.housekeeping.gschema.xml.in:33
+msgid "Whether donation reminders are enabled"
+msgstr "Vai ziedojumu atgādinājumi ir ieslēgti"
+
+#: data/org.gnome.settings-daemon.plugins.housekeeping.gschema.xml.in:34
+msgid "Enables or disables the low-frequency donation reminder notification."
+msgstr "Ieslēdz vai izslēdz retos ziedojumu atgādinājumu paziņojumus."
+
+#: data/org.gnome.settings-daemon.plugins.housekeeping.gschema.xml.in:38
+msgid "Last time the donation reminder was shown"
+msgstr "Kad pēdējo reizi rādīts ziedojumu atgādinājums"
+
+#: data/org.gnome.settings-daemon.plugins.housekeeping.gschema.xml.in:39
+msgid "Timestamp for the last time a donation reminder was shown."
+msgstr "Laikspiedols, kad pēdējo reizi tika rādīts ziedojumu atgādinājums."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:6
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:154
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:446
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:440
 msgid "Launch calculator"
 msgstr "Palaist kalkulatoru"
 
@@ -557,18 +577,18 @@ msgstr "Sasaiste, lai palaistu kalkulatoru."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:11
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:159
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:451
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:445
 msgid "Launch settings"
-msgstr "Palaišanas iestatījumi"
+msgstr "Palaist iestatījumus"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:12
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:160
 msgid "Binding to launch GNOME Settings."
-msgstr "Piesaiste GNOME palaišanas iestatījumiem."
+msgstr "Sasaiste, lai palaistu GNOME iestatījumus."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:16
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:164
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:456
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:450
 msgid "Launch email client"
 msgstr "Palaist e-pasta klientu"
 
@@ -579,7 +599,7 @@ msgstr "Sasaiste, lai palaistu e-pasta klientu."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:21
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:169
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:461
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:455
 msgid "Eject"
 msgstr "Izgrūst"
 
@@ -600,7 +620,7 @@ msgstr "Sasaiste, lai palaistu palīdzības pārlūku."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:31
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:179
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:466
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:460
 msgid "Home folder"
 msgstr "Mājas mape"
 
@@ -611,18 +631,18 @@ msgstr "Sasaiste, lai atvērtu mājas mapi."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:36
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:184
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:471
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:465
 msgid "Launch media player"
 msgstr "Palaist mediju atskaņotāju"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:37
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:185
 msgid "Binding to launch the media player."
-msgstr "Sasaiste, lai mediju atskaņotāju."
+msgstr "Sasaiste, lai palaistu mediju atskaņotāju."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:41
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:189
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:476
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:470
 msgid "Next track"
 msgstr "Nākamais celiņš"
 
@@ -633,7 +653,7 @@ msgstr "Sasaiste, lai pārietu uz nākamo celiņu."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:46
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:194
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:481
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:475
 msgid "Pause playback"
 msgstr "Pauzēt atskaņošanu"
 
@@ -644,7 +664,7 @@ msgstr "Sasaiste, lai pauzētu atskaņošanu."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:51
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:199
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:486
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:480
 msgid "Play (or play/pause)"
 msgstr "Atskaņot (vai atskaņot/pauzēt)"
 
@@ -656,190 +676,190 @@ msgstr "Sasaiste, lai sāktu atskaņošanu (vai pārslēgtu atskaņot/pauzēt)."
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:56
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:204
 msgid "Log out"
-msgstr "Atteikties"
+msgstr "Izrakstīties"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:57
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:205
 msgid "Binding to log out."
-msgstr "Sasaiste, lai atteiktos."
+msgstr "Sasaiste, lai izrakstītos."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:61
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:209
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:491
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:219
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:485
 msgid "Previous track"
 msgstr "Iepriekšējais celiņš"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:62
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:210
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:220
 msgid "Binding to skip to previous track."
 msgstr "Sasaiste, lai pārietu uz iepriekšējo celiņu."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:66
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:214
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:496
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:224
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:490
 msgid "Lock screen"
-msgstr "Noslēgt ekrānu"
+msgstr "Slēgt ekrānu"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:67
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:215
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:225
 msgid "Binding to lock the screen."
-msgstr "Sasaiste, lai noslēgtu ekrānu."
+msgstr "Sasaiste, lai slēgtu ekrānu."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:71
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:219
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:501
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:229
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:495
 msgid "Search"
 msgstr "Meklēt"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:72
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:220
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:230
 msgid "Binding to launch the search tool."
 msgstr "Sasaiste, lai palaistu meklēšanas rīku."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:76
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:224
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:506
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:234
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:500
 msgid "Stop playback"
 msgstr "Apturēt atskaņošanu"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:77
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:225
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:235
 msgid "Binding to stop playback."
 msgstr "Sasaiste, lai apturētu atskaņošanu."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:81
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:231
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:513
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:241
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:507
 msgid "Volume down"
 msgstr "Samazināt skaļumu"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:82
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:232
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:242
 msgid "Binding to lower the volume."
 msgstr "Sasaiste, lai samazinātu skaļumu."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:86
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:236
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:518
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:246
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:512
 msgid "Volume mute/unmute"
-msgstr "Klusums/nav klusums"
+msgstr "Apklusināt/atjaunot skaņu"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:87
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:237
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:247
 msgid "Binding to mute/unmute the volume."
 msgstr "Sasaiste, lai apklusinātu / atjaunotu skaļumu."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:91
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:241
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:523
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:251
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:517
 msgid "Volume up"
-msgstr "Palielināt skaņu"
+msgstr "Palielināt skaļumu"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:92
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:242
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:252
 msgid "Binding to raise the volume."
 msgstr "Sasaiste, lai paaugstinātu skaļumu."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:96
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:282
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:558
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:292
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:552
 msgid "Microphone mute/unmute"
-msgstr "Mikrofons kluss/nav kluss"
+msgstr "Ieslēgt/izslēgt mikrofonu"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:97
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:283
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:293
 msgid "Binding to mute/unmute the microphone."
-msgstr "Sasaiste, lai apklusinātu sistēmas mikrofonu."
+msgstr "Sasaiste, lai apklusinātu/atjaunotu mikrofona skaņu."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:101
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:287
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:563
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:297
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:557
 msgid "Launch web browser"
 msgstr "Palaist tīmekļa pārlūku"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:102
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:288
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:298
 msgid "Binding to launch the web browser."
 msgstr "Sasaiste, lai palaistu tīmekļa pārlūku."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:106
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:317
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:327
 msgid "Toggle magnifier"
 msgstr "Ieslēgt/izslēgt palielinātāju"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:107
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:318
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:328
 msgid "Binding to show the screen magnifier"
 msgstr "Sasaiste, lai parādītu palielinātāju"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:111
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:292
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:302
 msgid "Toggle screen reader"
 msgstr "Ieslēgt/izslēgt ekrāna lasītāju"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:112
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:293
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:303
 msgid "Binding to start the screen reader"
 msgstr "Sasaiste, lai palaistu ekrāna lasītāju"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:116
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:297
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:307
 msgid "Toggle on-screen keyboard"
 msgstr "Ieslēgt/izslēgt ekrāna tastatūru"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:117
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:298
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:308
 msgid "Binding to show the on-screen keyboard"
 msgstr "Sasaiste, lai parādītu ekrāna tastatūru"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:121
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:302
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:312
 msgid "Increase text size"
 msgstr "Palielināt teksta izmēru"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:122
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:303
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:313
 msgid "Binding to increase the text size"
 msgstr "Sasaiste, lai palielinātu teksta izmēru"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:126
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:307
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:317
 msgid "Decrease text size"
 msgstr "Samazināt teksta izmēru"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:127
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:308
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:318
 msgid "Binding to decrease the text size"
 msgstr "Sasaiste, lai samazinātu teksta izmēru"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:131
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:312
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:322
 msgid "Toggle contrast"
 msgstr "Ieslēgt/izslēgt kontrastu"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:132
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:313
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:323
 msgid "Binding to toggle the interface contrast"
 msgstr "Sasaiste, lai ieslēgtu/izslēgtu saskarnes kontrastu"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:136
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:322
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:332
 msgid "Magnifier zoom in"
-msgstr "Palielinātājs tuvina"
+msgstr "Palielinātājs: tuvināt"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:137
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:323
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:333
 msgid "Binding for the magnifier to zoom in"
 msgstr "Sasaiste, lai palielinātājs tuvinātu"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:141
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:327
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:569
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:337
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:563
 msgid "Magnifier zoom out"
-msgstr "Palielinātājs tālina"
+msgstr "Palielinātājs: tālināt"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:142
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:328
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:338
 msgid "Binding for the magnifier to zoom out"
 msgstr "Sasaiste, lai palielinātājs tālinātu"
 
@@ -849,448 +869,433 @@ msgstr "Pielāgotās taustiņu sasaistes"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:150
 msgid "List of custom keybindings"
-msgstr "Pielāgotās taustiņu sasaistes"
+msgstr "Pielāgoto taustiņu sasaistu saraksts"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:247
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:209
+msgid "Reboot"
+msgstr "Pārstartēt"
+
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:210
+msgid "Binding to reboot."
+msgstr "Sasaiste pārstartēšanai."
+
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:214
+msgid "Shut down"
+msgstr "Izslēgt"
+
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:215
+msgid "Binding to shut down."
+msgstr "Sasaiste izslēgšanai."
+
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:257
 msgid "Size of volume step"
 msgstr "Skaļuma soļa izmērs"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:248
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:258
 msgid "Size of the volume step for each volume change"
 msgstr "Skaļuma soļa izmērs katrai skaļuma izmaiņai"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:254
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:530
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:264
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:524
 msgid "Quiet volume down"
-msgstr "Kluss skaļums klusāk"
+msgstr "Klusi samazināt skaļumu"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:255
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:265
 msgid "Binding to lower the volume without emitting a sound effect."
 msgstr "Sasaiste, lai samazinātu skaļumu, neradot skaņas efektu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:259
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:535
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:269
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:529
 msgid "Quiet volume mute/unmute"
-msgstr "Kluss klusums/nav klusums"
+msgstr "Klusi apklusināt/atjaunot skaņu"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:260
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:270
 msgid "Binding to mute/unmute the volume without emitting a sound effect."
 msgstr "Sasaiste, lai apklusinātu / atjaunotu skaļumu, neradot skaņas efektu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:264
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:540
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:274
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:534
 msgid "Quiet volume up"
-msgstr "Kluss skaļums skaļāk"
+msgstr "Klusi palielināt skaļumu"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:265
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:275
 msgid "Binding to raise the volume without emitting a sound effect."
 msgstr "Sasaiste, lai paaugstinātu skaļumu, neradot skaņas efektu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:271
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:547
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:281
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:541
 msgid "Precise volume down"
-msgstr "Precīzs skaļums klusāk"
+msgstr "Precīzi samazināt skaļumu"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:272
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:282
 msgid "Binding to lower the volume with higher precision."
 msgstr "Sasaiste, lai samazinātu skaļumu ar augstāku precizitāti."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:276
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:552
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:286
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:546
 msgid "Precise volume up"
-msgstr "Precīzs skaļums skaļāk"
+msgstr "Precīzi palielināt skaļumu"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:277
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:287
 msgid "Binding to raise the volume with higher precision."
 msgstr "Sasaiste, lai paaugstinātu skaļumu ar augstāku precizitāti."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:332
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:342
 msgid "Toggle touchpad on/off"
-msgstr "Pārslēgt skārienpaliktni: ieslēgts/izslēgts"
+msgstr "Ieslēgt/izslēgt skārienpaliktni"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:333
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:343
 msgid "Binding to toggle the touchpad on/off."
-msgstr "Sasaiste, lai ieslēgtu/izslēgtu skārienpaliktni"
+msgstr "Sasaiste, lai ieslēgtu/izslēgtu skārienpaliktni."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:337
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:574
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:347
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:568
 msgid "Switch touchpad on"
 msgstr "Ieslēgt skārienpaliktni"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:338
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:348
 msgid "Binding to switch the touchpad on."
 msgstr "Sasaiste, lai ieslēgtu skārienpaliktni."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:342
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:579
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:352
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:573
 msgid "Switch touchpad off"
 msgstr "Izslēgt skārienpaliktni"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:343
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:353
 msgid "Binding to switch the touchpad off."
 msgstr "Sasaiste, lai izslēgtu skārienpaliktni."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:348
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:585
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:358
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:579
 msgid "Skip backward in current track"
 msgstr "Pārlēkt atpakaļ šajā celiņā"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:349
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:359
 msgid "Binding to skip backward in current track."
 msgstr "Sasaiste, lai pārlēktu atpakaļ šajā celiņā."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:353
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:590
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:363
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:584
 msgid "Skip forward in current track"
 msgstr "Pārlēkt uz priekšu šajā celiņā"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:354
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:364
 msgid "Binding to skip forward in current track."
 msgstr "Sasaiste, lai pārlēktu uz priekšu šajā celiņā."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:358
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:595
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:368
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:589
 msgid "Toggle repeat playback mode"
-msgstr "Pārslēgt atkārtojuma atskaņošanas režīmu"
+msgstr "Pārslēgt atkārtošanas režīmu"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:359
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:369
 msgid "Binding to toggle repeat mode in media player."
 msgstr ""
 "Sasaiste, lai pārslēgtu atkārtošanas atskaņošanas režīmu mediju atskaņotājā."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:363
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:600
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:373
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:594
 msgid "Toggle random playback mode"
 msgstr "Pārslēgt nejaušās atskaņošanas režīmu"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:364
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:374
 msgid "Binding to toggle random playback mode in media player."
 msgstr ""
 "Sasaiste, lai pārslēgtu nejaušās atskaņošanas režīmu mediju atskaņotājā."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:369
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:606
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:379
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:600
 msgid "Toggle automatic screen orientation"
 msgstr "Pārslēgt automātisko ekrāna orientāciju"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:370
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:380
 msgid "Binding to toggle automatic screen orientation."
 msgstr "Sasaiste, lai pārslēgtu automātisko ekrāna orientāciju."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:374
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:611
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:384
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:605
 msgid "Power button"
 msgstr "Ieslēgšanas poga"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:375
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:385
 msgid "Binding for power button."
-msgstr "Sasaistes ieslēgšanas pogai."
+msgstr "Sasaiste ieslēgšanas pogai."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:379
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:616
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:389
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:610
 msgid "Hibernate button"
-msgstr "Iemidzināšanas poga"
+msgstr "Hibernēšanas poga"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:380
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:390
 msgid "Binding to hibernate the machine."
-msgstr "Sasaiste, lai iemidzinātu datoru."
+msgstr "Sasaiste, lai hibernētu datoru."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:384
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:621
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:394
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:615
 msgid "Suspend button"
 msgstr "Iesnaudināšanas poga"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:385
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:395
 msgid "Binding to suspend the machine."
 msgstr "Sasaiste, lai iesnaudinātu datoru."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:390
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:627
-msgid "Screen brightness up"
-msgstr "Ekrāns paliek gaišāks"
-
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:391
-msgid "Binding to increase the screen brightness."
-msgstr "Sasaiste, lai palielinātu ekrāna gaišumu."
-
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:395
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:632
-msgid "Screen brightness down"
-msgstr "Ekrāns paliek tumšāks"
-
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:396
-msgid "Binding to decrease the screen brightness."
-msgstr "Sasaiste, lai samazinātu ekrāna gaišumu."
-
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:400
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:637
-msgid "Screen brightness cycle"
-msgstr "Ekrāna gaišuma cikls"
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:621
+msgid "Keyboard brightness up"
+msgstr "Palielināt tastatūras spilgtumu"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:401
-msgid "Binding to cycle the screen brightness."
-msgstr "Sasaiste, lai ciklētu ekrāna gaišumu."
+msgid "Binding to increase the keyboard brightness."
+msgstr "Sasaiste, lai palielinātu tastatūras spilgtumu."
+
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:405
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:626
+msgid "Keyboard brightness down"
+msgstr "Samazināt tastatūras spilgtumu"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:406
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:643
-msgid "Keyboard brightness up"
-msgstr "Tastatūra gaišāk"
+msgid "Binding to decrease the keyboard brightness."
+msgstr "Sasaiste, lai samazinātu tastatūras spilgtumu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:407
-msgid "Binding to increase the keyboard brightness."
-msgstr "Sasaiste, lai palielinātu tastatūras gaišumu."
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:410
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:631
+msgid "Keyboard brightness toggle"
+msgstr "Pārslēgt tastatūras spilgtumu"
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:411
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:648
-msgid "Keyboard brightness down"
-msgstr "Tastatūra tumšāk"
-
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:412
-msgid "Binding to decrease the keyboard brightness."
-msgstr "Sasaiste, lai samazinātu tastatūras gaišumu."
+msgid "Binding to toggle the keyboard brightness."
+msgstr "Sasaiste, lai pārslēgtu tastatūras spilgtumu."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:416
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:653
-msgid "Keyboard brightness toggle"
-msgstr "Tastatūra pārslēgt"
-
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:417
-msgid "Binding to toggle the keyboard brightness."
-msgstr "Sasaiste, lai pārslēgtu tastatūras gaišumu."
-
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:422
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:659
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:637
 msgid "Show battery status"
 msgstr "Rādīt baterijas statusu"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:423
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:417
 msgid "Binding to show current battery status."
 msgstr "Sasaiste, lai parādītu baterijas statusu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:428
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:665
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:422
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:643
 msgid "RF kill"
 msgstr "RF izslēgšana"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:429
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:423
 msgid "Binding to toggle airplane mode."
 msgstr "Sasaiste, lai pārslēgtu lidmašīnas režīmu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:433
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:670
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:427
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:648
 msgid "Bluetooth RF kill"
 msgstr "Bluetooth RF izslēgšana"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:434
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:428
 msgid "Binding to toggle bluetooth airplane mode."
-msgstr "Sasaiste, lai pārslēgtu bluetooth lidmašīnas režīmu."
+msgstr "Sasaiste, lai pārslēgtu Bluetooth lidmašīnas režīmu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:447
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:441
 msgid "Static binding to launch the calculator."
 msgstr "Statiskā sasaiste, lai palaistu kalkulatoru."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:452
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:446
 msgid "Static binding to launch GNOME Settings."
 msgstr "Statiskā sasaiste, lai palaistu GNOME iestatījumus."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:457
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:451
 msgid "Static binding to launch the email client."
 msgstr "Statiskā sasaiste, lai palaistu e-pasta klientu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:462
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:456
 msgid "Static binding to eject an optical disc."
 msgstr "Statiskā sasaiste, lai izgrūstu optisko disku."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:467
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:461
 msgid "Static binding to open the Home folder."
 msgstr "Statiskā sasaiste, lai atvērtu mājas mapi."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:472
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:466
 msgid "Static binding to launch the media player."
-msgstr "Statiskā sasaiste, lai mediju atskaņotāju."
+msgstr "Statiskā sasaiste, lai palaistu mediju atskaņotāju."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:477
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:471
 msgid "Static binding to skip to next track."
 msgstr "Statiskā sasaiste, lai pārietu uz nākamo celiņu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:482
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:476
 msgid "Static binding to pause playback."
 msgstr "Statiskā sasaiste, lai pauzētu atskaņošanu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:487
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:481
 msgid "Static binding to start playback (or toggle play/pause)."
 msgstr ""
 "Statiskā sasaiste, lai sāktu atskaņošanu (vai pārslēgtu atskaņot/pauzēt)."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:492
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:486
 msgid "Static binding to skip to previous track."
 msgstr "Statiskā sasaiste, lai pārietu uz iepriekšējo celiņu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:497
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:491
 msgid "Static binding to lock the screen."
-msgstr "Statiskā sasaiste, lai noslēgtu ekrānu."
+msgstr "Statiskā sasaiste, lai slēgtu ekrānu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:502
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:496
 msgid "Static binding to launch the search tool."
 msgstr "Statiskā sasaiste, lai palaistu meklēšanas rīku."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:507
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:501
 msgid "Static binding to stop playback."
 msgstr "Statiskā sasaiste, lai apturētu atskaņošanu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:514
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:508
 msgid "Static binding to lower the volume."
 msgstr "Statiskā sasaiste, lai samazinātu skaļumu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:519
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:536
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:513
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:530
 msgid "Static binding to mute/unmute the volume."
 msgstr "Statiskā sasaiste, lai apklusinātu / atjaunotu skaļumu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:524
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:518
 msgid "Static binding to raise the volume."
 msgstr "Statiskā sasaiste, lai paaugstinātu skaļumu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:531
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:525
 msgid "Static binding to lower the volume without emitting a sound effect."
 msgstr "Statiskā sasaiste, lai samazinātu skaļumu, neradot skaņas efektu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:541
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:535
 msgid "Static binding to raise the volume without emitting a sound effect."
 msgstr "Statiskā sasaiste, lai paaugstinātu skaļumu, neradot skaņas efektu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:548
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:542
 msgid "Static binding to lower the volume with higher precision."
 msgstr "Statiskā sasaiste, lai samazinātu skaļumu ar augstāku precizitāti."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:553
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:547
 msgid "Static binding to raise the volume with higher precision."
 msgstr "Statiskā sasaiste, lai paaugstinātu skaļumu ar augstāku precizitāti."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:559
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:553
 msgid "Static binding to mute/unmute the microphone."
-msgstr "Statiskā sasaiste, lai apklusinātu sistēmas mikrofonu."
+msgstr "Statiskā sasaiste, lai apklusinātu/atjaunotu mikrofona skaņu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:564
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:558
 msgid "Static binding to launch the web browser."
 msgstr "Statiskā sasaiste, lai palaistu tīmekļa pārlūku."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:570
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:564
 msgid "Static binding to toggle the touchpad on/off."
 msgstr "Statiskā sasaiste, lai ieslēgtu/izslēgtu skārienpaliktni."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:575
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:569
 msgid "Static binding to switch the touchpad on."
 msgstr "Statiskā sasaiste, lai ieslēgtu skārienpaliktni."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:580
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:574
 msgid "Static binding to switch the touchpad off."
 msgstr "Statiskā sasaiste, lai izslēgtu skārienpaliktni."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:586
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:580
 msgid "Static binding to skip backward in current track."
 msgstr "Statiskā sasaiste, lai pārlēktu atpakaļ šajā celiņā."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:591
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:585
 msgid "Static binding to skip forward in current track."
 msgstr "Statiskā sasaiste, lai pārlēktu uz priekšu šajā celiņā."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:596
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:590
 msgid "Static binding to toggle repeat mode in media player."
 msgstr ""
 "Statiskā sasaiste, lai pārslēgtu atkārtošanas režīmu mediju atskaņotājā."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:601
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:595
 msgid "Static binding to toggle random playback mode in media player."
 msgstr ""
 "Statiskā sasaiste, lai pārslēgtu nejaušās atskaņošanas režīmu mediju "
 "atskaņotājā."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:607
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:601
 msgid "Static binding to toggle automatic screen orientation."
 msgstr "Statiskā sasaiste, lai pārslēgtu automātisko ekrāna orientāciju."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:612
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:606
 msgid "Static binding for power button."
 msgstr "Statiskā sasaiste ieslēgšanas pogai."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:617
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:611
 msgid "Static binding to hibernate the machine."
-msgstr "Statiskā sasaiste, lai iemidzinātu datoru."
+msgstr "Statiskā sasaiste, lai hibernētu datoru."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:622
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:616
 msgid "Static binding to suspend the machine."
 msgstr "Statiskā sasaiste, lai iesnaudinātu datoru."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:628
-msgid "Static binding to increase the screen brightness."
-msgstr "Statiskā sasaiste, lai palielinātu ekrāna gaišumu."
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:622
+msgid "Static binding to increase the keyboard brightness."
+msgstr "Statiskā sasaiste, lai palielinātu tastatūras spilgtumu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:633
-msgid "Static binding to decrease the screen brightness."
-msgstr "Statiskā sasaiste, lai samazinātu ekrāna gaišumu."
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:627
+msgid "Static binding to decrease the keyboard brightness."
+msgstr "Statiskā sasaiste, lai samazinātu tastatūras spilgtumu."
+
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:632
+msgid "Static binding to toggle the keyboard brightness."
+msgstr "Statiskā sasaiste, lai pārslēgtu tastatūras spilgtumu."
 
 #: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:638
-msgid "Static binding to cycle the screen brightness."
-msgstr "Statiskā sasaiste, lai ciklētu ekrāna gaišumu."
-
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:644
-msgid "Static binding to increase the keyboard brightness."
-msgstr "Statiskā sasaiste, lai palielinātu tastatūras gaišumu."
-
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:649
-msgid "Static binding to decrease the keyboard brightness."
-msgstr "Statiskā sasaiste, lai samazinātu tastatūras gaišumu."
-
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:654
-msgid "Static binding to toggle the keyboard brightness."
-msgstr "Statiskā sasaiste, lai pārslēgtu tastatūras gaišumu."
-
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:660
 msgid "Static binding to show current battery status."
 msgstr "Statiskā sasaiste, lai parādītu baterijas statusu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:666
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:644
 msgid "Static binding to toggle airplane mode."
 msgstr "Statiskā sasaiste, lai pārslēgtu lidmašīnas režīmu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:671
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:649
 msgid "Static binding to toggle bluetooth airplane mode."
-msgstr "Statiskā sasaiste, lai pārslēgtu bluetooth lidmašīnas režīmu."
+msgstr "Statiskā sasaiste, lai pārslēgtu Bluetooth lidmašīnas režīmu."
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:678
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:656
 msgid "Name"
 msgstr "Nosaukums"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:679
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:657
 msgid "Name of the custom binding"
 msgstr "Pielāgotās sasaistes nosaukums"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:683
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:661
 msgid "Binding"
 msgstr "Sasaiste"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:684
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:662
 msgid "Binding for the custom binding"
 msgstr "Sasaistes taustiņi"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:688
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:666
 msgid "Command"
 msgstr "Komanda"
 
-#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:689
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:667
 msgid "Command to run when the binding is invoked"
 msgstr "Komanda, ko palaiž sasaiste"
 
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:671
+msgid "Enable in Lockscreen"
+msgstr "Ieslēgt slēgšanas ekrānā"
+
+#: data/org.gnome.settings-daemon.plugins.media-keys.gschema.xml.in:672
+msgid "Whether the command can be invoked while the lockscreen is shown"
+msgstr "Vai komandu var izsaukt, kamēr tiek rādīts slēgšanas ekrāns"
+
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:6
 msgid "The brightness of the screen when idle"
-msgstr "Ekrāna gaišums, kad ir dīkstāvē"
+msgstr "Ekrāna spilgtums, kad ir dīkstāvē"
 
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:7
 msgid ""
 "This is the laptop panel screen brightness used when the session is idle."
 msgstr ""
-"Šis ir klēpjdatora paneļa ekrāna gaišums, ko izmantot, kad sesija ir "
+"Šis ir klēpjdatora paneļa ekrāna spilgtums, ko izmantot, kad sesija ir "
 "dīkstāvē."
 
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:11
@@ -1305,7 +1310,7 @@ msgstr ""
 
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:16
 msgid "Sleep timeout computer when on AC"
-msgstr "Snaušanas taimauts, kad dators izmanto maiņstrāvu"
+msgstr "Iesnaudināšanas noildze, kad dators izmanto maiņstrāvu"
 
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:17
 msgid ""
@@ -1313,22 +1318,22 @@ msgid ""
 "before it goes to sleep. A value of 0 means never."
 msgstr ""
 "Laiks sekundēs, cik ilgi datoram, kas izmanto maiņstrāvu, ir jābūt "
-"neaktīvam, pirms tas iesnaužas. Vērtība 0 nozīmē “nekad”."
+"neaktīvam, pirms tas tiek iesnaudināts. Vērtība 0 nozīmē „nekad”."
 
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:21
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:31
 msgid "Whether to hibernate, suspend or do nothing when inactive"
-msgstr "Vai iemigt, iesnaust vai neko nedarīt, kad ir neaktīvs"
+msgstr "Vai hibernēt, iesnaudināt vai neko nedarīt, kad ir neaktīvs"
 
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:22
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:32
 msgid ""
 "The type of sleeping that should be performed when the computer is inactive."
-msgstr "Iesnaušanas veids, ko vajadzētu veikt, kad dators ir neaktīvs."
+msgstr "Iesnaudināšanas veids, ko veikt, kad dators ir neaktīvs."
 
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:26
 msgid "Sleep timeout computer when on battery"
-msgstr "Snaušanas taimauts, kad dators izmanto bateriju"
+msgstr "Iesnaudināšanas noildze, kad dators izmanto bateriju"
 
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:27
 msgid ""
@@ -1336,7 +1341,7 @@ msgid ""
 "inactive before it goes to sleep. A value of 0 means never."
 msgstr ""
 "Laiks sekundēs, cik ilgi datoram, kas izmanto bateriju, ir jābūt neaktīvam, "
-"pirms tas iesnaužas. Vērtība 0 nozīmē “nekad”."
+"pirms tas tiek iesnaudināts. Vērtība 0 nozīmē „nekad”."
 
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:36
 msgid "Enable the ALS sensor"
@@ -1344,11 +1349,11 @@ msgstr "Ieslēgt ALS sensoru"
 
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:37
 msgid "If the ambient light sensor functionality is enabled."
-msgstr "Ja ir ieslēgts apkārtnes apgaismojuma sensors."
+msgstr "Vai ir ieslēgta apkārtējās gaismas sensora funkcionalitāte."
 
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:41
 msgid "Power button action"
-msgstr "Strāvas pogas darbība"
+msgstr "Ieslēgšanas pogas darbība"
 
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:42
 msgid ""
@@ -1356,14 +1361,13 @@ msgid ""
 "only honor the 'nothing' action, and will shutdown otherwise. Tablets always "
 "suspend, ignoring all the other action options."
 msgstr ""
-"Darbība, ko veikt, kad ir piespiesta sistēmas ieslēgšanas poga. Virtuālās "
-"mašīnas var izpildīt tikai darbību “nothing” un citos gadījumos tiks "
-"izslēgtas. Planšetes vienmēr tiks iesnaudinātas, ignorējot visas citas "
-"opcijas."
+"Darbība, ko veikt, kad tiek nospiesta sistēmas ieslēgšanas poga. Virtuālās "
+"mašīnas ievēro tikai darbību „nothing”, citos gadījumos tās tiek izslēgtas. "
+"Planšetes vienmēr tiek iesnaudinātas, ignorējot visas citas darbību opcijas."
 
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:46
 msgid "Enable power-saver profile when battery is low"
-msgstr "Ieslēdz jaudas taupīšanas profilu, kad baterijas līmenis ir zems"
+msgstr "Ieslēgt enerģijas taupīšanas profilu, kad baterijas līmenis ir zems"
 
 #: data/org.gnome.settings-daemon.plugins.power.gschema.xml.in:47
 msgid ""
@@ -1371,47 +1375,47 @@ msgid ""
 "if the battery is low."
 msgstr ""
 "Automātiski ieslēdz profilu \"power-saver\" (enerģijas taupīšana), "
-"izmantojoit power-profiles-daemon, kad baterijas līmenis ir zems."
+"izmantojot power-profiles-daemon, kad baterijas līmenis ir zems."
 
 #: data/org.gnome.settings-daemon.plugins.sharing.gschema.xml.in:6
 msgid "On which connections the service is enabled"
-msgstr "Uz kura no savienojumiem ir ieslēgts pakalpojums"
+msgstr "Kuros savienojumos ir ieslēgts pakalpojums"
 
 #: data/org.gnome.settings-daemon.plugins.sharing.gschema.xml.in:7
 msgid ""
 "The list of NetworkManager connections (each one represented with its UUID) "
 "on which this service is enabled and started."
 msgstr ""
-"Saraksts ar NetworkManager savienojumiem (katrs tiek attēlots ar savu UUID) "
-"ar kuru šis serviss ir ieslēgts un palaists."
+"Saraksts ar NetworkManager savienojumiem (katrs norādīts ar savu UUID), "
+"kuros šis pakalpojums ir ieslēgts un palaists."
 
 #: data/org.gnome.settings-daemon.plugins.xsettings.gschema.xml.in:6
 msgid "List of explicitly disabled GTK+ modules"
-msgstr "Saraksts ar skaidri deaktivētiem GTK+ moduļiem"
+msgstr "Saraksts ar tieši izslēgtiem GTK+ moduļiem"
 
 #: data/org.gnome.settings-daemon.plugins.xsettings.gschema.xml.in:7
 msgid ""
 "A list of strings representing the GTK+ modules that will not be loaded, "
 "even if enabled by default in their configuration."
 msgstr ""
-"Saraksts ar virknēm, kas apzīme GTK+ moduļus, kuri netiks ielādēti, pat ja "
-"ja to noklusētā konfigurācija tos ir aktivējusi."
+"Virkņu saraksts ar GTK+ moduļiem, kuri netiks ielādēti, pat ja to "
+"konfigurācijā tie pēc noklusējuma ir ieslēgti."
 
 #: data/org.gnome.settings-daemon.plugins.xsettings.gschema.xml.in:11
 msgid "List of explicitly enabled GTK+ modules"
-msgstr "Saraksts ar skaidri aktivētiem GTK+ moduļiem"
+msgstr "Saraksts ar tieši ieslēgtiem GTK+ moduļiem"
 
 #: data/org.gnome.settings-daemon.plugins.xsettings.gschema.xml.in:12
 msgid ""
 "A list of strings representing the GTK+ modules that will be loaded, usually "
 "in addition to conditional and forcibly disabled ones."
 msgstr ""
-"Saraksts ar virknēm, kas apzīme GTK+ moduļus, kuri tiks ielādēti, parasti "
-"klāt pie nosacījuma no piespiedu kārtā deaktivētajiem."
+"Virkņu saraksts, kas apzīmē GTK+ moduļus, kuri tiks ielādēti, parasti "
+"papildus nosacītajiem un piespiedu kārtā izslēgtajiem."
 
 #: data/org.gnome.settings-daemon.plugins.xsettings.gschema.xml.in:16
 msgid "A dictionary of XSETTINGS to override"
-msgstr "XSETTINGS vārdnīca, ko pārrakstīt"
+msgstr "XSETTINGS vārdnīca, ko pārdefinēt"
 
 #: data/org.gnome.settings-daemon.plugins.xsettings.gschema.xml.in:17
 msgid ""
@@ -1419,10 +1423,10 @@ msgid ""
 "either strings, signed int32s or (in the case of colors), 4-tuples of uint16 "
 "(red, green, blue, alpha; 65535 is fully opaque)."
 msgstr ""
-"Šī vārdnīca attēlo XSETTINGS nosaukumus, lai pārrakstītu vērtības. Vērtībām "
-"ir jābūt vai nu virknēm, int32 ar zīmi, vai (krāsu gadījumos) 4 vērtību "
-"kortežs no uint16 (sarkans, zaļš, zils, alfa; 65535 ir pilnīgi "
-"necaurspīdīgs)."
+"Šī vārdnīca piesaista XSETTINGS nosaukumiem pārdefinējamās vērtības. "
+"Vērtībām ir jābūt vai nu virknēm, int32 ar zīmi, vai (krāsu gadījumā) "
+"kortežiem no četrām uint16 vērtībām (sarkans, zaļš, zils, alfa; 65535 ir "
+"pilnīgi necaurspīdīgs)."
 
 #: data/org.gnome.settings-daemon.plugins.xsettings.gschema.xml.in:23
 msgid "Antialiasing"
@@ -1435,8 +1439,8 @@ msgid ""
 "and “rgba” for subpixel antialiasing (LCD screens only)."
 msgstr ""
 "Kāda veida nogludināšanu izmantot, kad renderē fontus. Iespējamās vērtības "
-"ir: “none”, lai neizmantotu nogludināšanu, “grayscale” standarta pelēktoņu "
-"nogludināšanai, un “rgba” apakšpikseļu nogludināšanai (tikai LCD ekrāniem)."
+"ir: „none”, lai neizmantotu nogludināšanu, „grayscale” standarta pelēktoņu "
+"nogludināšanai, un „rgba” apakšpikseļu nogludināšanai (tikai LCD ekrāniem)."
 
 #: data/org.gnome.settings-daemon.plugins.xsettings.gschema.xml.in:28
 msgid "Hinting"
@@ -1455,16 +1459,15 @@ msgid ""
 "rendering depending on the quality of the font, the font format and the "
 "state of FreeType’s font engines."
 msgstr ""
-"Kādu norādīšanu (hinting) izmantot, kad attēlo fontus. Iespējamās vērtības "
-"ir “none”, lai neizmantotu norādīšanu; “slight”, lai piemērotu tikai pie Y "
-"ass, kā Microsoft ClearType, DirectWrite un Adobe slēgtie fontu attēlošanas "
-"dziņi. Ignorē fontā iekļautās norādes un tās ģenerē automātiski. Ubuntu "
-"izmanto pēc noklusējuma. Ir ieteicams. Tas, ko nozīmē “medium” un “full” ir "
-"atkarīgs no fontu formāta (.ttf, .otf, .pfa/.pfb) un instalētās FreeType "
-"versijas. Tie parasti mēģina piemērot glifus X un Y asīm (izņemto .otf: "
-"tikai Y). Tas var radīt kropļojumus un/vai nekonsekventu attēlošanu, "
-"atkarībā no fontu kvalitātes, fontu formāta un FreeType fontu dzinēja "
-"stāvokļa."
+"Kādu norādīšanu (hinting) izmantot, attēlojot fontus. Iespējamās vērtības ir "
+"„none”, lai neizmantotu norādīšanu; „slight”, lai pielāgotu tikai Y asij, kā "
+"Microsoft ClearType, DirectWrite un Adobe slēgtie fontu attēlošanas dzinēji. "
+"Ignorē fontā iekļautās norādes un ģenerē tās algoritmiski. Ubuntu izmanto "
+"pēc noklusējuma. Ieteicams. Tas, ko nozīmē „medium” un „full”, ir atkarīgs "
+"no fonta formāta (.ttf, .otf, .pfa/.pfb) un instalētās FreeType versijas. "
+"Tie parasti mēģina pielāgot glifus gan X, gan Y asij (izņemot .otf: tikai "
+"Y). Tas var radīt kropļojumus un/vai nekonsekventu attēlošanu atkarībā no "
+"fonta kvalitātes, fonta formāta un FreeType fontu dzinēju stāvokļa."
 
 #: data/org.gnome.settings-daemon.plugins.xsettings.gschema.xml.in:33
 msgid "RGBA order"
@@ -1476,130 +1479,138 @@ msgid ""
 "is set to “rgba”. Possible values are: “rgb” for red on left (most common), "
 "“bgr” for blue on left, “vrgb” for red on top, “vbgr” for red on bottom."
 msgstr ""
-"Apakšpikseļu secība LCD ekrānā; tiek izmantots tikai, kad nogludināšana ir "
-"iestatīta uz “rgba”. Iespējamās  vērtības ir “rgb”, kad pa kreisi ir sarkanā "
-"(visizplatītākā), “bgr”, kad pa kreisi ir zilā, “vbgr”, kad sarkanā ir "
-"apakšā."
+"Apakšpikseļu secība LCD ekrānā; tiek izmantota tikai tad, kad nogludināšana "
+"ir iestatīta uz „rgba”. Iespējamās vērtības ir „rgb”, kad pa kreisi ir "
+"sarkanā (visizplatītākā), „bgr”, kad pa kreisi ir zilā, „vrgb”, kad sarkanā "
+"ir augšā, „vbgr”, kad sarkanā ir apakšā."
 
-#: plugins/color/gsd-color-calibrate.c:138
+#: plugins/color/gsd-color-calibrate.c:139
 msgid "Color"
 msgstr "Krāsa"
 
 #. TRANSLATORS: button: this is to open GCM
-#: plugins/color/gsd-color-calibrate.c:144
+#: plugins/color/gsd-color-calibrate.c:145
 msgid "Recalibrate now"
 msgstr "Pārkalibrēt tagad"
 
 #. TRANSLATORS: this is when the device has not been recalibrated in a while
-#: plugins/color/gsd-color-calibrate.c:186
+#: plugins/color/gsd-color-calibrate.c:187
 msgid "Recalibration required"
 msgstr "Nepieciešama pārkalibrēšana"
 
 #. TRANSLATORS: this is when the display has not been recalibrated in a while
-#: plugins/color/gsd-color-calibrate.c:198
+#: plugins/color/gsd-color-calibrate.c:199
 #, c-format
 msgid "The display “%s” should be recalibrated soon."
-msgstr "Ekrānu “%s” drīz vajadzētu pārkalibrēt."
+msgstr "Ekrānu „%s” drīz vajadzētu pārkalibrēt."
 
 #. TRANSLATORS: this is when the printer has not been recalibrated in a while
-#: plugins/color/gsd-color-calibrate.c:207
+#: plugins/color/gsd-color-calibrate.c:208
 #, c-format
 msgid "The printer “%s” should be recalibrated soon."
-msgstr "Printeri “%s” drīz vajadzētu pārkalibrēt."
+msgstr "Printeri „%s” drīz vajadzētu pārkalibrēt."
 
 #. TRANSLATORS: this is the application name
-#: plugins/color/gsd-color-calibrate.c:345
-#: plugins/color/gsd-color-calibrate.c:361
+#: plugins/color/gsd-color-calibrate.c:350
+#: plugins/color/gsd-color-calibrate.c:372
 msgid "GNOME Settings Daemon Color Plugin"
 msgstr "GNOME iestatījumu dēmona krāsu spraudnis"
 
 #. TRANSLATORS: this is a sound description
-#: plugins/color/gsd-color-calibrate.c:347
+#: plugins/color/gsd-color-calibrate.c:352
 msgid "Color calibration device added"
 msgstr "Krāsu kalibrēšanas ierīce pievienota"
 
 #. TRANSLATORS: this is a sound description
-#: plugins/color/gsd-color-calibrate.c:363
+#: plugins/color/gsd-color-calibrate.c:374
 msgid "Color calibration device removed"
 msgstr "Krāsu kalibrēšanas ierīce noņemta"
 
 #. Translators: UTC here means the Coordinated Universal Time.
 #. * %:::z will be replaced by the offset from UTC e.g. UTC+02
-#: plugins/datetime/gsd-datetime-manager.c:93
+#: plugins/datetime/gsd-datetime-manager.c:107
 msgid "UTC%:::z"
 msgstr "UTC%:::z"
 
-#: plugins/datetime/gsd-datetime-manager.c:97
+#: plugins/datetime/gsd-datetime-manager.c:111
 #, c-format
 msgid "Time Zone Updated to %s (%s)"
 msgstr "Laika josla ir atjaunināta uz %s (%s)"
 
-#: plugins/datetime/gsd-datetime-manager.c:113
+#: plugins/datetime/gsd-datetime-manager.c:126
 msgid "Settings"
 msgstr "Iestatījumi"
 
-#: plugins/datetime/gsd-datetime-manager.c:123
+#: plugins/datetime/gsd-datetime-manager.c:135
 msgid "Date & Time Settings"
 msgstr "Datuma un laika iestatījumi"
 
-#: plugins/housekeeping/gsd-disk-space.c:628
+#: plugins/housekeeping/gsd-disk-space.c:654
 msgid "Disk Space"
 msgstr "Diska vieta"
 
-#: plugins/housekeeping/gsd-disk-space.c:641
+#: plugins/housekeeping/gsd-disk-space.c:674
 msgid "Examine"
 msgstr "Izpētīt"
 
-#: plugins/housekeeping/gsd-disk-space.c:652
+#: plugins/housekeeping/gsd-disk-space.c:683
 msgid "Empty Trash"
-msgstr "Iztukšot miskasti"
+msgstr "Iztukšot atkritni"
 
-#: plugins/housekeeping/gsd-disk-space.c:660
+#: plugins/housekeeping/gsd-disk-space.c:691
 msgid "Ignore"
 msgstr "Ignorēt"
 
-#: plugins/housekeeping/gsd-disk-space.c:691
+#: plugins/housekeeping/gsd-disk-space.c:722
 #, c-format
 msgid "Low Disk Space on “%s”"
-msgstr "Maz diska vietas uz “%s”"
+msgstr "Maz diska vietas uz „%s”"
 
-#: plugins/housekeeping/gsd-disk-space.c:693
+#: plugins/housekeeping/gsd-disk-space.c:724
 #, c-format
 msgid ""
 "The volume “%s” has only %s disk space remaining.  You may free up some "
 "space by emptying the trash."
 msgstr ""
-"Uz sējuma “%s” ir atlicis tikai %s diska vietas. Iespējams, jūs varat "
-"atbrīvot vietu, iztukšojot miskasti."
+"Uz sējuma „%s” ir atlicis tikai %s diska vietas. Iespējams, jūs varat "
+"atbrīvot vietu, iztukšojot atkritni."
 
-#: plugins/housekeeping/gsd-disk-space.c:697
+#: plugins/housekeeping/gsd-disk-space.c:728
 #, c-format
 msgid "The volume “%s” has only %s disk space remaining."
-msgstr "Uz sējuma “%s” ir atlicis tikai %s diska vietas."
+msgstr "Uz sējuma „%s” ir atlicis tikai %s diska vietas."
 
-#: plugins/housekeeping/gsd-disk-space.c:702
+#: plugins/housekeeping/gsd-disk-space.c:733
 msgid "Low Disk Space"
 msgstr "Maz diska vietas"
 
-#: plugins/housekeeping/gsd-disk-space.c:704
+#: plugins/housekeeping/gsd-disk-space.c:735
 #, c-format
 msgid ""
 "This computer has only %s disk space remaining.  You may free up some space "
 "by emptying the trash."
 msgstr ""
-"Uz datora ir atlicis tikai %s diska vietas. Iespējams, jūs varat atbrīvot "
-"vietu, iztukšojot miskasti."
+"Šajā datorā ir atlicis tikai %s diska vietas. Iespējams, jūs varat atbrīvot "
+"vietu, iztukšojot atkritni."
 
-#: plugins/housekeeping/gsd-disk-space.c:707
+#: plugins/housekeeping/gsd-disk-space.c:738
 #, c-format
 msgid "This computer has only %s disk space remaining."
 msgstr "Šajā datorā ir atlicis tikai %s diska vietas."
+
+#: plugins/housekeeping/gsd-donation-reminder.c:133
+msgid "GNOME"
+msgstr "GNOME"
+
+#: plugins/housekeeping/gsd-donation-reminder.c:140
+msgid "Donate"
+msgstr "Ziedot"
 
 #. TRANSLATORS: %s is the application name.
 #: plugins/housekeeping/gsd-systemd-notify.c:82
 #, c-format
 msgid "%s Stopped"
-msgstr "%s apturēts"
+msgstr "Lietotne %s ir apturēta"
 
 #. TRANSLATORS: %s is the application name.
 #: plugins/housekeeping/gsd-systemd-notify.c:85
@@ -1608,7 +1619,7 @@ msgid ""
 "Device memory is nearly full. %s was using a lot of memory and was forced to "
 "stop."
 msgstr ""
-"Ierīces atmiņa ir gandrīz pilna. %s aizņēma daudz atmiņas un tā tika "
+"Ierīces atmiņa ir gandrīz pilna. Lietotne %s aizņēma daudz atmiņas un tika "
 "apturēta piespiedu kārtā."
 
 #. TRANSLATORS: A terminal tab/window was killed.
@@ -1636,9 +1647,6 @@ msgstr "Lietotne apturēta"
 #. TRANSLATORS: We don't have a good description of what was killed.
 #: plugins/housekeeping/gsd-systemd-notify.c:96
 #, c-format
-#| msgid ""
-#| "Device memory is nearly full. An application that was using a lot of "
-#| "memory and was forced to stop."
 msgid ""
 "Device memory is nearly full. An application was using a lot of memory and "
 "was forced to stop."
@@ -1646,110 +1654,111 @@ msgstr ""
 "Ierīces atmiņa ir gandrīz pilna. Lietotne aizņēma daudz atmiņas un tika "
 "apturēta piespiedu kārtā."
 
-#: plugins/media-keys/gsd-media-keys-manager.c:2254
-msgid "Bluetooth disabled"
-msgstr "Bluetooth atslēgts"
+#: plugins/media-keys/gsd-media-keys-manager.c:2336
+msgid "Bluetooth Disabled"
+msgstr "Bluetooth izslēgts"
 
-#: plugins/media-keys/gsd-media-keys-manager.c:2257
-msgid "Bluetooth enabled"
+#: plugins/media-keys/gsd-media-keys-manager.c:2339
+msgid "Bluetooth Enabled"
 msgstr "Bluetooth ieslēgts"
 
-#: plugins/media-keys/gsd-media-keys-manager.c:2261
-msgid "Airplane mode enabled"
+#: plugins/media-keys/gsd-media-keys-manager.c:2343
+msgid "Airplane Mode Enabled"
 msgstr "Lidmašīnas režīms ieslēgts"
 
-#: plugins/media-keys/gsd-media-keys-manager.c:2264
-msgid "Airplane mode disabled"
+#: plugins/media-keys/gsd-media-keys-manager.c:2346
+msgid "Airplane Mode Disabled"
 msgstr "Lidmašīnas režīms izslēgts"
 
-#: plugins/media-keys/gsd-media-keys-manager.c:2303
+#: plugins/media-keys/gsd-media-keys-manager.c:2385
 msgid "Hardware Airplane Mode"
 msgstr "Lidmašīnas režīms aparatūrā"
 
-#: plugins/power/gpm-common.c:88
+#: plugins/power/gpm-common.c:84
 msgid "Unknown time"
 msgstr "Nezināms laiks"
 
-#: plugins/power/gpm-common.c:93
+#: plugins/power/gpm-common.c:89
 #, c-format
 msgid "%i minute"
 msgid_plural "%i minutes"
-msgstr[0] "%i minute"
-msgstr[1] "%i minūtes"
-msgstr[2] "%i minūšu"
+msgstr[0] "%i minūšu"
+msgstr[1] "%i minūte"
+msgstr[2] "%i minūtes"
 
-#: plugins/power/gpm-common.c:103
+#: plugins/power/gpm-common.c:99
 #, c-format
 msgid "%i hour"
 msgid_plural "%i hours"
-msgstr[0] "%i stunda"
-msgstr[1] "%i stundas"
-msgstr[2] "%i stundu"
+msgstr[0] "%i stundu"
+msgstr[1] "%i stunda"
+msgstr[2] "%i stundas"
 
 #. TRANSLATOR: "%i %s %i %s" are "%i hours %i minutes"
 #. * Swap order with "%2$s %2$i %1$s %1$i if needed
-#: plugins/power/gpm-common.c:109
+#: plugins/power/gpm-common.c:105
 #, c-format
 msgid "%i %s %i %s"
 msgstr "%i %s %i %s"
 
-#: plugins/power/gpm-common.c:110
+#: plugins/power/gpm-common.c:106
 msgid "hour"
 msgid_plural "hours"
-msgstr[0] "stunda"
-msgstr[1] "stundas"
-msgstr[2] "stundu"
+msgstr[0] "stundu"
+msgstr[1] "stunda"
+msgstr[2] "stundas"
 
-#: plugins/power/gpm-common.c:111
+#: plugins/power/gpm-common.c:107
 msgid "minute"
 msgid_plural "minutes"
-msgstr[0] "minūte"
-msgstr[1] "minūtes"
-msgstr[2] "minūšu"
+msgstr[0] "minūšu"
+msgstr[1] "minūte"
+msgstr[2] "minūtes"
 
 #. TRANSLATORS: this is the sound description
-#: plugins/power/gpm-common.c:419 plugins/power/gsd-power-manager.c:925
-#: plugins/power/gsd-power-manager.c:1009
+#: plugins/power/gpm-common.c:324 plugins/power/gsd-power-manager.c:945
+#: plugins/power/gsd-power-manager.c:1033
 msgid "Battery is critically low"
-msgstr "Baterija ir tukša"
+msgstr "Baterijas līmenis ir kritiski zems"
 
 #. TRANSLATORS: this is the notification application name
-#: plugins/power/gsd-power-manager.c:370
+#: plugins/power/gsd-power-manager.c:376
 msgid "Power"
 msgstr "Barošana"
 
 #. TRANSLATORS: UPS is now discharging
-#: plugins/power/gsd-power-manager.c:408
+#: plugins/power/gsd-power-manager.c:416
 msgid "UPS Discharging"
 msgstr "UPS izlādējas"
 
 #. TRANSLATORS: tell the user how much time they have got
-#: plugins/power/gsd-power-manager.c:413
+#: plugins/power/gsd-power-manager.c:421
 #, c-format
 msgid "%s of UPS backup power remaining"
-msgstr "Atlicis %s no UPS jaudas"
+msgstr "UPS rezerves barošanas pietiks vēl %s"
 
-#: plugins/power/gsd-power-manager.c:416
+#: plugins/power/gsd-power-manager.c:424
 msgid "Unknown amount of UPS backup power remaining"
 msgstr "Atlicis nezināms daudzums no UPS rezerves jaudas"
 
-#. TRANSLATORS: notification title, a wireless mouse is low or very low on power
-#: plugins/power/gsd-power-manager.c:516
+#. TRANSLATORS: notification title, a wireless mouse is low or very low on
+#. power
+#: plugins/power/gsd-power-manager.c:528
 msgid "Mouse battery low"
 msgstr "Peles baterija gandrīz tukša"
 
 #. TRANSLATORS: notification body, a wireless mouse is low on power
-#: plugins/power/gsd-power-manager.c:519
+#: plugins/power/gsd-power-manager.c:531
 #, c-format
 msgid "Wireless mouse is low on power (%.0f%%)"
-msgstr "Bezvadu peles baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Bezvadu peles baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:520
+#: plugins/power/gsd-power-manager.c:532
 msgid "Wireless mouse is low on power"
 msgstr "Bezvadu peles baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a wireless mouse is very low on power
-#: plugins/power/gsd-power-manager.c:522
+#: plugins/power/gsd-power-manager.c:534
 #, c-format
 msgid ""
 "Wireless mouse is very low on power (%.0f%%). This device will soon stop "
@@ -1758,7 +1767,7 @@ msgstr ""
 "Bezvadu peles baterijai ir palicis maz enerģijas (%.0f%%). Ja netiks "
 "uzlādēta, šī ierīce drīz pārstās darboties."
 
-#: plugins/power/gsd-power-manager.c:524
+#: plugins/power/gsd-power-manager.c:536
 msgid ""
 "Wireless mouse is very low on power. This device will soon stop functioning "
 "if not charged."
@@ -1766,23 +1775,24 @@ msgstr ""
 "Bezvadu peles baterijai ir palicis maz enerģijas. Ja netiks uzlādēta, šī "
 "ierīce drīz pārstās darboties."
 
-#. TRANSLATORS: notification title, a wireless keyboard is low or very low on power
-#: plugins/power/gsd-power-manager.c:529
+#. TRANSLATORS: notification title, a wireless keyboard is low or very low on
+#. power
+#: plugins/power/gsd-power-manager.c:541
 msgid "Keyboard battery low"
 msgstr "Tastatūras baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a wireless keyboard is low on power
-#: plugins/power/gsd-power-manager.c:532
+#: plugins/power/gsd-power-manager.c:544
 #, c-format
 msgid "Wireless keyboard is low on power (%.0f%%)"
-msgstr "Bezvadu tastatūras baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Bezvadu tastatūras baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:533
+#: plugins/power/gsd-power-manager.c:545
 msgid "Wireless keyboard is low on power"
 msgstr "Bezvadu tastatūras baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a wireless keyboard is very low on power
-#: plugins/power/gsd-power-manager.c:535
+#: plugins/power/gsd-power-manager.c:547
 #, c-format
 msgid ""
 "Wireless keyboard is very low on power (%.0f%%). This device will soon stop "
@@ -1791,7 +1801,7 @@ msgstr ""
 "Bezvadu tastatūras baterijai ir palicis maz enerģijas (%.0f%%). Ja netiks "
 "uzlādēta, šī ierīce drīz pārstās darboties."
 
-#: plugins/power/gsd-power-manager.c:537
+#: plugins/power/gsd-power-manager.c:549
 msgid ""
 "Wireless keyboard is very low on power. This device will soon stop "
 "functioning if not charged."
@@ -1799,65 +1809,70 @@ msgstr ""
 "Bezvadu tastatūras baterijai ir palicis maz enerģijas. Ja netiks uzlādēta, "
 "šī ierīce drīz pārstās darboties."
 
-#. TRANSLATORS: notification title, a PDA (Personal Digital Assistance device) is low or very on power
-#: plugins/power/gsd-power-manager.c:542
+#. TRANSLATORS: notification title, a PDA (Personal Digital Assistance device)
+#. is low or very on power
+#: plugins/power/gsd-power-manager.c:554
 msgid "PDA battery low"
 msgstr "PDA baterija ir gandrīz tukša"
 
-#. TRANSLATORS: notification body, a PDA (Personal Digital Assistance device) is low on power
-#: plugins/power/gsd-power-manager.c:545
+#. TRANSLATORS: notification body, a PDA (Personal Digital Assistance device)
+#. is low on power
+#: plugins/power/gsd-power-manager.c:557
 #, c-format
 msgid "PDA is low on power (%.0f%%)"
-msgstr "PDA baterija ir gandrīz tukša (%.1f%%)"
+msgstr "PDA baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:546
+#: plugins/power/gsd-power-manager.c:558
 msgid "PDA is low on power"
 msgstr "PDA baterija ir gandrīz tukša"
 
-#. TRANSLATORS: notification body, a PDA (Personal Digital Assistance device) is very low on power
-#: plugins/power/gsd-power-manager.c:548
+#. TRANSLATORS: notification body, a PDA (Personal Digital Assistance device)
+#. is very low on power
+#: plugins/power/gsd-power-manager.c:560
 #, c-format
 msgid ""
 "PDA is very low on power (%.0f%%). This device will soon stop functioning if "
 "not charged."
 msgstr ""
-"PDA palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī ierīce drīz "
-"pārstās darboties."
+"PDA ierīcei ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī ierīce "
+"drīz pārstās darboties."
 
-#: plugins/power/gsd-power-manager.c:550
+#: plugins/power/gsd-power-manager.c:562
 msgid ""
 "PDA is very low on power. This device will soon stop functioning if not "
 "charged."
 msgstr ""
-"PDA palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce drīz pārstās "
-"darboties."
+"PDA ierīcei ir palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce drīz "
+"pārstās darboties."
 
-#. TRANSLATORS: notification title, a cell phone (mobile phone) is low or very low on power
-#: plugins/power/gsd-power-manager.c:555
+#. TRANSLATORS: notification title, a cell phone (mobile phone) is low or very
+#. low on power
+#: plugins/power/gsd-power-manager.c:567
 msgid "Cell phone battery low"
 msgstr "Mobilā tālruņa baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a cell phone (mobile phone) is low on power
-#: plugins/power/gsd-power-manager.c:558
+#: plugins/power/gsd-power-manager.c:570
 #, c-format
 msgid "Cell phone is low on power (%.0f%%)"
-msgstr "Mobilā tālruņa baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Mobilā tālruņa baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:559
+#: plugins/power/gsd-power-manager.c:571
 msgid "Cell phone is low on power"
 msgstr "Mobilā tālruņa baterija ir gandrīz tukša"
 
-#. TRANSLATORS: notification body, a cell phone (mobile phone) is very low on power
-#: plugins/power/gsd-power-manager.c:561
+#. TRANSLATORS: notification body, a cell phone (mobile phone) is very low on
+#. power
+#: plugins/power/gsd-power-manager.c:573
 #, c-format
 msgid ""
 "Cell phone is very low on power (%.0f%%). This device will soon stop "
 "functioning if not charged."
 msgstr ""
-"Mobilajam tālrunim palicis maz enerģijas (%.1f%%). Ja netiks uzlādēta, šī "
+"Mobilajam tālrunim palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī "
 "ierīce drīz pārstās darboties."
 
-#: plugins/power/gsd-power-manager.c:563
+#: plugins/power/gsd-power-manager.c:575
 msgid ""
 "Cell phone is very low on power. This device will soon stop functioning if "
 "not charged."
@@ -1865,23 +1880,26 @@ msgstr ""
 "Mobilajam tālrunim palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce drīz "
 "pārstās darboties."
 
-#. TRANSLATORS: notification title, a media player (e.g. mp3 player) is low or very low on power
-#: plugins/power/gsd-power-manager.c:568
+#. TRANSLATORS: notification title, a media player (e.g. mp3 player) is low or
+#. very low on power
+#: plugins/power/gsd-power-manager.c:580
 msgid "Media player battery low"
 msgstr "Mediju atskaņotāja baterija ir gandrīz tukša"
 
-#. TRANSLATORS: notification body, a media player (e.g. mp3 player) is low on power
-#: plugins/power/gsd-power-manager.c:571
+#. TRANSLATORS: notification body, a media player (e.g. mp3 player) is low on
+#. power
+#: plugins/power/gsd-power-manager.c:583
 #, c-format
 msgid "Media player is low on power (%.0f%%)"
-msgstr "Mediju atskaņotāja baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Mediju atskaņotāja baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:572
+#: plugins/power/gsd-power-manager.c:584
 msgid "Media player is low on power"
 msgstr "Mediju atskaņotāja baterija ir gandrīz tukša"
 
-#. TRANSLATORS: notification body, a media player (e.g. mp3 player) is very low on power
-#: plugins/power/gsd-power-manager.c:574
+#. TRANSLATORS: notification body, a media player (e.g. mp3 player) is very
+#. low on power
+#: plugins/power/gsd-power-manager.c:586
 #, c-format
 msgid ""
 "Media player is very low on power (%.0f%%). This device will soon stop "
@@ -1890,7 +1908,7 @@ msgstr ""
 "Mediju atskaņotājam palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī "
 "ierīce drīz pārstās darboties."
 
-#: plugins/power/gsd-power-manager.c:576
+#: plugins/power/gsd-power-manager.c:588
 msgid ""
 "Media player is very low on power. This device will soon stop functioning if "
 "not charged."
@@ -1898,32 +1916,35 @@ msgstr ""
 "Mediju atskaņotājam palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce "
 "drīz pārstās darboties."
 
-#. TRANSLATORS: notification title, a graphics tablet (e.g. wacom) is low or very low on power
-#: plugins/power/gsd-power-manager.c:581
+#. TRANSLATORS: notification title, a graphics tablet (e.g. wacom) is low or
+#. very low on power
+#: plugins/power/gsd-power-manager.c:593
 msgid "Tablet battery low"
 msgstr "Planšetes baterija ir gandrīz tukša"
 
-#. TRANSLATORS: notification body, a graphics tablet (e.g. wacom) is low on power
-#: plugins/power/gsd-power-manager.c:584
+#. TRANSLATORS: notification body, a graphics tablet (e.g. wacom) is low on
+#. power
+#: plugins/power/gsd-power-manager.c:596
 #, c-format
 msgid "Tablet is low on power (%.0f%%)"
-msgstr "Planšetes baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Planšetes baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:585
+#: plugins/power/gsd-power-manager.c:597
 msgid "Tablet is low on power"
 msgstr "Planšetes baterija ir gandrīz tukša"
 
-#. TRANSLATORS: notification body, a graphics tablet (e.g. wacom) is very low on power
-#: plugins/power/gsd-power-manager.c:587
+#. TRANSLATORS: notification body, a graphics tablet (e.g. wacom) is very low
+#. on power
+#: plugins/power/gsd-power-manager.c:599
 #, c-format
 msgid ""
 "Tablet is very low on power (%.0f%%). This device will soon stop functioning "
 "if not charged."
 msgstr ""
-"Planšetei palicis maz enerģijas (%.1f%%). Ja netiks uzlādēta, šī ierīce drīz "
+"Planšetei palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī ierīce drīz "
 "pārstās darboties."
 
-#: plugins/power/gsd-power-manager.c:589
+#: plugins/power/gsd-power-manager.c:601
 msgid ""
 "Tablet is very low on power. This device will soon stop functioning if not "
 "charged."
@@ -1931,23 +1952,26 @@ msgstr ""
 "Planšetei palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce drīz pārstās "
 "darboties."
 
-#. TRANSLATORS: notification title, an attached computer (e.g. ipad) is low or very low on power
-#: plugins/power/gsd-power-manager.c:594
+#. TRANSLATORS: notification title, an attached computer (e.g. ipad) is low or
+#. very low on power
+#: plugins/power/gsd-power-manager.c:606
 msgid "Attached computer battery low"
 msgstr "Pievienotā datora baterija gandrīz tukša"
 
-#. TRANSLATORS: notification body, an attached computer (e.g. ipad) is low on power
-#: plugins/power/gsd-power-manager.c:597
+#. TRANSLATORS: notification body, an attached computer (e.g. ipad) is low on
+#. power
+#: plugins/power/gsd-power-manager.c:609
 #, c-format
 msgid "Attached computer is low on power (%.0f%%)"
 msgstr "Pievienotā datora baterija gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:598
+#: plugins/power/gsd-power-manager.c:610
 msgid "Attached computer is low on power"
 msgstr "Pievienotā datora baterija gandrīz tukša"
 
-#. TRANSLATORS: notification body, an attached computer (e.g. ipad) is very low on power
-#: plugins/power/gsd-power-manager.c:600
+#. TRANSLATORS: notification body, an attached computer (e.g. ipad) is very
+#. low on power
+#: plugins/power/gsd-power-manager.c:612
 #, c-format
 msgid ""
 "Attached computer is very low on power (%.0f%%). The device will soon "
@@ -1956,7 +1980,7 @@ msgstr ""
 "Pievienotajam datoram ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, "
 "šī ierīce drīz izslēgsies."
 
-#: plugins/power/gsd-power-manager.c:602
+#: plugins/power/gsd-power-manager.c:614
 msgid ""
 "Attached computer is very low on power. The device will soon shutdown if not "
 "charged."
@@ -1964,119 +1988,126 @@ msgstr ""
 "Pievienotajam datoram ir palicis maz enerģijas. Ja netiks uzlādēta, šī "
 "ierīce drīz izslēgsies."
 
-#. TRANSLATORS: notification title, a game controller (e.g. joystick or joypad) is low or very low on power
-#: plugins/power/gsd-power-manager.c:607
+#. TRANSLATORS: notification title, a game controller (e.g. joystick or
+#. joypad) is low or very low on power
+#: plugins/power/gsd-power-manager.c:619
 msgid "Game controller battery low"
-msgstr "Spēļu kontroliera baterija gandrīz tukša"
+msgstr "Spēļu kontrollera baterija gandrīz tukša"
 
-#. TRANSLATORS: notification body, a game controller (e.g. joystick or joypad) is low on power
-#: plugins/power/gsd-power-manager.c:610
+#. TRANSLATORS: notification body, a game controller (e.g. joystick or joypad)
+#. is low on power
+#: plugins/power/gsd-power-manager.c:622
 #, c-format
 msgid "Game controller is low on power (%.0f%%)"
-msgstr "Spēļu kontroliera baterijā atlicis maz strāvas (%.0f%%)"
+msgstr "Spēļu kontrollera baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:611
+#: plugins/power/gsd-power-manager.c:623
 msgid "Game controller is low on power"
-msgstr "Spēļu kontroliera baterijā atlicis maz strāvas"
+msgstr "Spēļu kontrollera baterija ir gandrīz tukša"
 
-#. TRANSLATORS: notification body, an attached game controller (e.g. joystick or joypad) is very low on power
-#: plugins/power/gsd-power-manager.c:613
+#. TRANSLATORS: notification body, an attached game controller (e.g. joystick
+#. or joypad) is very low on power
+#: plugins/power/gsd-power-manager.c:625
 #, c-format
 msgid ""
 "Game controller is very low on power (%.0f%%). The device will soon shutdown "
 "if not charged."
 msgstr ""
-"Spēļu kontrolierim ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī "
+"Spēļu kontrollerim ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī "
 "ierīce drīz izslēgsies."
 
-#: plugins/power/gsd-power-manager.c:615
+#: plugins/power/gsd-power-manager.c:627
 msgid ""
 "Game controller is very low on power. The device will soon shutdown if not "
 "charged."
 msgstr ""
-"Spēļu kontrolierim ir palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce "
+"Spēļu kontrollerim ir palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce "
 "drīz izslēgsies."
 
 #. TRANSLATORS: notification title, a pen is low or very low on power
-#: plugins/power/gsd-power-manager.c:620
+#: plugins/power/gsd-power-manager.c:632
 msgid "Pen battery low"
 msgstr "Spalvas baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a pen is low on power
-#: plugins/power/gsd-power-manager.c:623
+#: plugins/power/gsd-power-manager.c:635
 #, c-format
 msgid "Pen is low on power (%.0f%%)"
-msgstr "Spalvas baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Spalvas baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:624
+#: plugins/power/gsd-power-manager.c:636
 msgid "Pen is low on power"
 msgstr "Spalvas baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a pen is very low on power
-#: plugins/power/gsd-power-manager.c:626
+#: plugins/power/gsd-power-manager.c:638
 #, c-format
 msgid ""
 "Pen is very low on power (%.0f%%). The device will soon shutdown if not "
 "charged."
 msgstr ""
-"Spalvā ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī ierīce drīz "
-"izslēgsies."
+"Spalvai ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī ierīce "
+"drīz izslēgsies."
 
-#: plugins/power/gsd-power-manager.c:628
+#: plugins/power/gsd-power-manager.c:640
 msgid "Pen is very low on power. The device will soon shutdown if not charged."
 msgstr ""
-"Spalvā ir palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce drīz "
+"Spalvai ir palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce drīz "
 "izslēgsies."
 
-#. TRANSLATORS: notification title, an external touchpad is low or very low on power
-#: plugins/power/gsd-power-manager.c:633
+#. TRANSLATORS: notification title, an external touchpad is low or very low on
+#. power
+#: plugins/power/gsd-power-manager.c:645
 msgid "Touchpad battery low"
-msgstr "Skārnienpaliktņa baterija gandrīz tukša"
+msgstr "Skārienpaliktņa baterija gandrīz tukša"
 
 #. TRANSLATORS: notification body, an external touchpad is low on power
-#: plugins/power/gsd-power-manager.c:636
+#: plugins/power/gsd-power-manager.c:648
 #, c-format
 msgid "Touchpad is low on power (%.0f%%)"
-msgstr "Skārnienpaliktņa baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Skārienpaliktņa baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:637
+#: plugins/power/gsd-power-manager.c:649
 msgid "Touchpad is low on power"
-msgstr "Skārnienpaliktņa baterija ir gandrīz tukša"
+msgstr "Skārienpaliktņa baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, an external touchpad is very low on power
-#: plugins/power/gsd-power-manager.c:639
+#: plugins/power/gsd-power-manager.c:651
 #, c-format
 msgid ""
 "Touchpad is very low on power (%.0f%%). The device will soon shutdown if not "
 "charged."
 msgstr ""
-"Skārnienpaliktnim ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī "
+"Skārienpaliktnim ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī "
 "ierīce drīz izslēgsies."
 
-#: plugins/power/gsd-power-manager.c:641
+#: plugins/power/gsd-power-manager.c:653
 msgid ""
 "Touchpad is very low on power. The device will soon shutdown if not charged."
 msgstr ""
-"Skārnienpaliktnim ir palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce "
+"Skārienpaliktnim ir palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce "
 "drīz izslēgsies."
 
-#. TRANSLATORS: notification title, a headset (headphones + microphone) is low or very low on power
-#: plugins/power/gsd-power-manager.c:646
+#. TRANSLATORS: notification title, a headset (headphones + microphone) is low
+#. or very low on power
+#: plugins/power/gsd-power-manager.c:658
 msgid "Headset battery low"
-msgstr "Austiņām ar mikrofonu baterija ir gandrīz tukša"
+msgstr "Austiņu ar mikrofonu baterija ir gandrīz tukša"
 
-#. TRANSLATORS: notification body, a headset (headphones + microphone) is low on power
-#: plugins/power/gsd-power-manager.c:649
+#. TRANSLATORS: notification body, a headset (headphones + microphone) is low
+#. on power
+#: plugins/power/gsd-power-manager.c:661
 #, c-format
 msgid "Headset is low on power (%.0f%%)"
-msgstr "Austiņām ar mikrofonu baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Austiņu ar mikrofonu baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:650
+#: plugins/power/gsd-power-manager.c:662
 msgid "Headset is low on power"
-msgstr "Austiņām ar mikrofonu baterija ir gandrīz tukša"
+msgstr "Austiņu ar mikrofonu baterija ir gandrīz tukša"
 
-#. TRANSLATORS: notification body, a headset (headphones + microphone) is very low on power
-#: plugins/power/gsd-power-manager.c:652
+#. TRANSLATORS: notification body, a headset (headphones + microphone) is very
+#. low on power
+#: plugins/power/gsd-power-manager.c:664
 #, c-format
 msgid ""
 "Headset is very low on power (%.0f%%). The device will soon shutdown if not "
@@ -2085,7 +2116,7 @@ msgstr ""
 "Austiņām ar mikrofonu ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, "
 "šī ierīce drīz izslēgsies."
 
-#: plugins/power/gsd-power-manager.c:654
+#: plugins/power/gsd-power-manager.c:666
 msgid ""
 "Headset is very low on power. The device will soon shutdown if not charged."
 msgstr ""
@@ -2093,54 +2124,56 @@ msgstr ""
 "ierīce drīz izslēgsies."
 
 #. TRANSLATORS: notification title, speaker is low or very low on power
-#: plugins/power/gsd-power-manager.c:659
+#: plugins/power/gsd-power-manager.c:671
 msgid "Speaker battery low"
-msgstr "Skandu baterija ir gandrīz tukša"
+msgstr "Skaļruņa baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a speaker is low on power
-#: plugins/power/gsd-power-manager.c:662
+#: plugins/power/gsd-power-manager.c:674
 #, c-format
 msgid "Speaker is low on power (%.0f%%)"
-msgstr "Skandu baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Skaļruņa baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:663
+#: plugins/power/gsd-power-manager.c:675
 msgid "Speaker is low on power"
-msgstr "Skandu baterija ir gandrīz tukša"
+msgstr "Skaļruņa baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a speaker is very low on power
-#: plugins/power/gsd-power-manager.c:665
+#: plugins/power/gsd-power-manager.c:677
 #, c-format
 msgid ""
 "Speaker is very low on power (%.0f%%). The device will soon shutdown if not "
 "charged."
 msgstr ""
-"Skandām ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī ierīce "
+"Skaļrunim ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī ierīce "
 "drīz izslēgsies."
 
-#: plugins/power/gsd-power-manager.c:667
+#: plugins/power/gsd-power-manager.c:679
 msgid ""
 "Speaker is very low on power. The device will soon shutdown if not charged."
 msgstr ""
-"Skandām ir palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce drīz "
+"Skaļrunim ir palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce drīz "
 "izslēgsies."
 
-#. TRANSLATORS: notification title, headphones (no microphone) are low or very low on power
-#: plugins/power/gsd-power-manager.c:672
+#. TRANSLATORS: notification title, headphones (no microphone) are low or very
+#. low on power
+#: plugins/power/gsd-power-manager.c:684
 msgid "Headphones battery low"
 msgstr "Austiņu baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, headphones (no microphone) are low on power
-#: plugins/power/gsd-power-manager.c:675
+#: plugins/power/gsd-power-manager.c:687
 #, c-format
 msgid "Headphones are low on power (%.0f%%)"
-msgstr "Austiņu baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Austiņu baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:676
+#: plugins/power/gsd-power-manager.c:688
 msgid "Headphones are low on power"
 msgstr "Austiņu baterija ir gandrīz tukša"
 
-#. TRANSLATORS: notification body, headphones (no microphone) are very low on power
-#: plugins/power/gsd-power-manager.c:678
+#. TRANSLATORS: notification body, headphones (no microphone) are very low on
+#. power
+#: plugins/power/gsd-power-manager.c:690
 #, c-format
 msgid ""
 "Headphones are very low on power (%.0f%%). The device will soon shutdown if "
@@ -2149,7 +2182,7 @@ msgstr ""
 "Austiņām ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī ierīce "
 "drīz izslēgsies."
 
-#: plugins/power/gsd-power-manager.c:680
+#: plugins/power/gsd-power-manager.c:692
 msgid ""
 "Headphones are very low on power. The device will soon shutdown if not "
 "charged."
@@ -2157,23 +2190,24 @@ msgstr ""
 "Austiņām ir palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce drīz "
 "izslēgsies."
 
-#. TRANSLATORS: notification title, an audio device is low or very low on power
-#: plugins/power/gsd-power-manager.c:685
+#. TRANSLATORS: notification title, an audio device is low or very low on
+#. power
+#: plugins/power/gsd-power-manager.c:697
 msgid "Audio device battery low"
-msgstr "Audio ierīcei baterija gandrīz tukša"
+msgstr "Audio ierīces baterija gandrīz tukša"
 
 #. TRANSLATORS: notification body, an audio device is low on power
-#: plugins/power/gsd-power-manager.c:688
+#: plugins/power/gsd-power-manager.c:700
 #, c-format
 msgid "Audio device is low on power (%.0f%%)"
-msgstr "Audio ierīcei  baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Audio ierīces baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:689
+#: plugins/power/gsd-power-manager.c:701
 msgid "Audio device is low on power"
-msgstr "Audio ierīcei  baterija ir gandrīz tukša"
+msgstr "Audio ierīces baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, an audio device is very low on power
-#: plugins/power/gsd-power-manager.c:691
+#: plugins/power/gsd-power-manager.c:703
 #, c-format
 msgid ""
 "Audio device is very low on power (%.0f%%). The device will soon shutdown if "
@@ -2182,7 +2216,7 @@ msgstr ""
 "Audio ierīcei ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī "
 "ierīce drīz izslēgsies."
 
-#: plugins/power/gsd-power-manager.c:693
+#: plugins/power/gsd-power-manager.c:705
 msgid ""
 "Audio device is very low on power. The device will soon shutdown if not "
 "charged."
@@ -2190,23 +2224,24 @@ msgstr ""
 "Audio ierīcei ir palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce drīz "
 "izslēgsies."
 
-#. TRANSLATORS: notification title, a remote control is low or very low on power
-#: plugins/power/gsd-power-manager.c:698
+#. TRANSLATORS: notification title, a remote control is low or very low on
+#. power
+#: plugins/power/gsd-power-manager.c:710
 msgid "Remote battery low"
 msgstr "Pults baterija gandrīz tukša"
 
 #. TRANSLATORS: notification body, an remote control is low on power
-#: plugins/power/gsd-power-manager.c:701
+#: plugins/power/gsd-power-manager.c:713
 #, c-format
 msgid "Remote is low on power (%.0f%%)"
-msgstr "Pults baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Pults baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:702
+#: plugins/power/gsd-power-manager.c:714
 msgid "Remote is low on power"
 msgstr "Pults baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a remote control is very low on power
-#: plugins/power/gsd-power-manager.c:704
+#: plugins/power/gsd-power-manager.c:716
 #, c-format
 msgid ""
 "Remote is very low on power (%.0f%%). The device will soon shutdown if not "
@@ -2215,7 +2250,7 @@ msgstr ""
 "Pultij ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī ierīce drīz "
 "izslēgsies."
 
-#: plugins/power/gsd-power-manager.c:706
+#: plugins/power/gsd-power-manager.c:718
 msgid ""
 "Remote is very low on power. The device will soon shutdown if not charged."
 msgstr ""
@@ -2223,22 +2258,22 @@ msgstr ""
 "izslēgsies."
 
 #. TRANSLATORS: notification title, a printer is low or very low on power
-#: plugins/power/gsd-power-manager.c:711
+#: plugins/power/gsd-power-manager.c:723
 msgid "Printer battery low"
 msgstr "Printera baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a printer is low on power
-#: plugins/power/gsd-power-manager.c:714
+#: plugins/power/gsd-power-manager.c:726
 #, c-format
 msgid "Printer is low on power (%.0f%%)"
-msgstr "Printera baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Printera baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:715
+#: plugins/power/gsd-power-manager.c:727
 msgid "Printer is low on power"
 msgstr "Printera baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a printer is very low on power
-#: plugins/power/gsd-power-manager.c:717
+#: plugins/power/gsd-power-manager.c:729
 #, c-format
 msgid ""
 "Printer is very low on power (%.0f%%). The device will soon shutdown if not "
@@ -2247,7 +2282,7 @@ msgstr ""
 "Printerim ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī ierīce "
 "drīz izslēgsies."
 
-#: plugins/power/gsd-power-manager.c:719
+#: plugins/power/gsd-power-manager.c:731
 msgid ""
 "Printer is very low on power. The device will soon shutdown if not charged."
 msgstr ""
@@ -2255,22 +2290,22 @@ msgstr ""
 "izslēgsies."
 
 #. TRANSLATORS: notification title, a scanner is low or very low on power
-#: plugins/power/gsd-power-manager.c:724
+#: plugins/power/gsd-power-manager.c:736
 msgid "Scanner battery low"
 msgstr "Skenera baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a scanner is low on power
-#: plugins/power/gsd-power-manager.c:727
+#: plugins/power/gsd-power-manager.c:739
 #, c-format
 msgid "Scanner is low on power (%.0f%%)"
-msgstr "Skenera baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Skenera baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:728
+#: plugins/power/gsd-power-manager.c:740
 msgid "Scanner is low on power"
 msgstr "Skenera baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a scanner is very low on power
-#: plugins/power/gsd-power-manager.c:730
+#: plugins/power/gsd-power-manager.c:742
 #, c-format
 msgid ""
 "Scanner is very low on power (%.0f%%). The device will soon shutdown if not "
@@ -2279,7 +2314,7 @@ msgstr ""
 "Skenerim ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī ierīce "
 "drīz izslēgsies."
 
-#: plugins/power/gsd-power-manager.c:732
+#: plugins/power/gsd-power-manager.c:744
 msgid ""
 "Scanner is very low on power. The device will soon shutdown if not charged."
 msgstr ""
@@ -2287,22 +2322,22 @@ msgstr ""
 "izslēgsies."
 
 #. TRANSLATORS: notification title, a camera is low or very low on power
-#: plugins/power/gsd-power-manager.c:737
+#: plugins/power/gsd-power-manager.c:749
 msgid "Camera battery low"
 msgstr "Kameras baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a camera is low on power
-#: plugins/power/gsd-power-manager.c:740
+#: plugins/power/gsd-power-manager.c:752
 #, c-format
 msgid "Camera is low on power (%.0f%%)"
-msgstr "Kameras baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Kameras baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:741
+#: plugins/power/gsd-power-manager.c:753
 msgid "Camera is low on power"
 msgstr "Kameras baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a camera is very low on power
-#: plugins/power/gsd-power-manager.c:743
+#: plugins/power/gsd-power-manager.c:755
 #, c-format
 msgid ""
 "Camera is very low on power (%.0f%%). The device will soon shutdown if not "
@@ -2311,30 +2346,31 @@ msgstr ""
 "Kamerai ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī ierīce "
 "drīz izslēgsies."
 
-#: plugins/power/gsd-power-manager.c:745
+#: plugins/power/gsd-power-manager.c:757
 msgid ""
 "Camera is very low on power. The device will soon shutdown if not charged."
 msgstr ""
 "Kamerai ir palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce drīz "
 "izslēgsies."
 
-#. TRANSLATORS: notification title, a Bluetooth device is low or very low on power
-#: plugins/power/gsd-power-manager.c:750
+#. TRANSLATORS: notification title, a Bluetooth device is low or very low on
+#. power
+#: plugins/power/gsd-power-manager.c:762
 msgid "Bluetooth device battery low"
 msgstr "Bluetooth ierīces baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a Bluetooth device is low on power
-#: plugins/power/gsd-power-manager.c:753
+#: plugins/power/gsd-power-manager.c:765
 #, c-format
 msgid "Bluetooth device is low on power (%.0f%%)"
-msgstr "Bluetooth ierīces baterija ir gandrīz tukša (%.1f%%)"
+msgstr "Bluetooth ierīces baterija ir gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:754
+#: plugins/power/gsd-power-manager.c:766
 msgid "Bluetooth device is low on power"
 msgstr "Bluetooth ierīces baterija ir gandrīz tukša"
 
 #. TRANSLATORS: notification body, a Bluetooth device is very low on power
-#: plugins/power/gsd-power-manager.c:756
+#: plugins/power/gsd-power-manager.c:768
 #, c-format
 msgid ""
 "Bluetooth device is very low on power (%.0f%%). The device will soon "
@@ -2343,7 +2379,7 @@ msgstr ""
 "Bluetooth ierīcei ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, šī "
 "ierīce drīz izslēgsies."
 
-#: plugins/power/gsd-power-manager.c:758
+#: plugins/power/gsd-power-manager.c:770
 msgid ""
 "Bluetooth device is very low on power. The device will soon shutdown if not "
 "charged."
@@ -2351,23 +2387,26 @@ msgstr ""
 "Bluetooth ierīcei ir palicis maz enerģijas. Ja netiks uzlādēta, šī ierīce "
 "drīz izslēgsies."
 
-#. TRANSLATORS: notification title, a connected (wireless) device or peripheral of unhandled type is low or very on power
-#: plugins/power/gsd-power-manager.c:764
+#. TRANSLATORS: notification title, a connected (wireless) device or
+#. peripheral of unhandled type is low or very on power
+#: plugins/power/gsd-power-manager.c:776
 msgid "Connected device battery is low"
 msgstr "Pievienotās ierīces baterija ir gandrīz tukša"
 
-#. TRANSLATORS: notification body, a connected (wireless) device or peripheral of unhandled type is low on power
-#: plugins/power/gsd-power-manager.c:767
+#. TRANSLATORS: notification body, a connected (wireless) device or peripheral
+#. of unhandled type is low on power
+#: plugins/power/gsd-power-manager.c:779
 #, c-format
 msgid "A connected device is low on power (%.0f%%)"
 msgstr "Pievienotās ierīces baterija gandrīz tukša (%.0f%%)"
 
-#: plugins/power/gsd-power-manager.c:768
+#: plugins/power/gsd-power-manager.c:780
 msgid "A connected device is low on power"
 msgstr "Pievienotās ierīces baterija gandrīz tukša"
 
-#. TRANSLATORS: notification body, a connected (wireless) device or peripheral of unhandled type is very low on power
-#: plugins/power/gsd-power-manager.c:770
+#. TRANSLATORS: notification body, a connected (wireless) device or peripheral
+#. of unhandled type is very low on power
+#: plugins/power/gsd-power-manager.c:782
 #, c-format
 msgid ""
 "A connected device is very low on power (%.0f%%). The device will soon "
@@ -2376,7 +2415,7 @@ msgstr ""
 "Pievienotajai ierīcei ir palicis maz enerģijas (%.0f%%). Ja netiks uzlādēta, "
 "šī ierīce drīz izslēgsies."
 
-#: plugins/power/gsd-power-manager.c:772
+#: plugins/power/gsd-power-manager.c:784
 msgid ""
 "A connected device is very low on power. The device will soon shutdown if "
 "not charged."
@@ -2384,154 +2423,155 @@ msgstr ""
 "Pievienotajai ierīcei ir palicis maz enerģijas. Ja netiks uzlādēta, šī "
 "ierīce drīz izslēgsies."
 
-#. TRANSLATORS: notification title, the battery of this laptop/tablet/phone is running low, shows percentage remaining
-#: plugins/power/gsd-power-manager.c:798
+#. TRANSLATORS: notification title, the battery of this laptop/tablet/phone is
+#. running low, shows percentage remaining
+#: plugins/power/gsd-power-manager.c:811
 msgid "Low Battery"
 msgstr "Baterijā ir maz enerģijas"
 
-#. TRANSLATORS: notification body, the battery of this laptop/tablet/phone is running low, shows percentage remaining
-#: plugins/power/gsd-power-manager.c:801
+#. TRANSLATORS: notification body, the battery of this laptop/tablet/phone is
+#. running low, shows percentage remaining
+#: plugins/power/gsd-power-manager.c:814
 #, c-format
 msgid "%.0f%% battery remaining"
-msgstr "Atlicis %.0f%% jaudas"
+msgstr "Baterijā atlikuši %.0f%%"
 
-#. TRANSLATORS: notification title, an Uninterruptible Power Supply (UPS) is running low, shows percentage remaining
-#: plugins/power/gsd-power-manager.c:804
+#. TRANSLATORS: notification title, an Uninterruptible Power Supply (UPS) is
+#. running low, shows percentage remaining
+#: plugins/power/gsd-power-manager.c:817
 msgid "UPS Low"
 msgstr "UPS gandrīz tukšs"
 
-#. TRANSLATORS: notification body, an Uninterruptible Power Supply (UPS) is running low, shows percentage remaining
-#. TRANSLATORS: notification body, an Uninterruptible Power Supply (UPS) is running low, warning about action happening soon
-#: plugins/power/gsd-power-manager.c:807 plugins/power/gsd-power-manager.c:880
+#. TRANSLATORS: notification body, an Uninterruptible Power Supply (UPS) is
+#. running low, shows percentage remaining
+#. TRANSLATORS: notification body, an Uninterruptible Power Supply (UPS) is
+#. running low, warning about action happening soon
+#: plugins/power/gsd-power-manager.c:820 plugins/power/gsd-power-manager.c:897
 #, c-format
 msgid "%.0f%% UPS power remaining"
 msgstr "Atlicis %.0f%% no UPS jaudas"
 
 #. TRANSLATORS: this is the sound description
-#: plugins/power/gsd-power-manager.c:845
+#: plugins/power/gsd-power-manager.c:861
 msgid "Battery is low"
 msgstr "Baterijā ir maz enerģijas"
 
-#. TRANSLATORS: notification title, the battery of this laptop/tablet/phone is critically low, advice on what the user should do
-#: plugins/power/gsd-power-manager.c:871
+#. TRANSLATORS: notification title, the battery of this laptop/tablet/phone is
+#. critically low, advice on what the user should do
+#: plugins/power/gsd-power-manager.c:888
 msgid "Battery Almost Empty"
 msgstr "Baterija ir gandrīz tukša"
 
-#. TRANSLATORS: notification body, the battery of this laptop/tablet/phone is critically running low, advice on what the user should do
-#: plugins/power/gsd-power-manager.c:874
+#. TRANSLATORS: notification body, the battery of this laptop/tablet/phone is
+#. critically running low, advice on what the user should do
+#: plugins/power/gsd-power-manager.c:891
 #, c-format
 msgid "Connect power now"
 msgstr "Pievienojiet barošanu tagad"
 
-#. TRANSLATORS: notification title, an Uninterruptible Power Supply (UPS) is running low, warning about action happening soon
-#: plugins/power/gsd-power-manager.c:877
+#. TRANSLATORS: notification title, an Uninterruptible Power Supply (UPS) is
+#. running low, warning about action happening soon
+#: plugins/power/gsd-power-manager.c:894
 msgid "UPS Almost Empty"
 msgstr "UPS ir gandrīz tukšs"
 
-#. TRANSLATORS: notification title, the battery of this laptop/tablet/phone is critically low, warning about action happening now
-#: plugins/power/gsd-power-manager.c:948
+#. TRANSLATORS: notification title, the battery of this laptop/tablet/phone is
+#. critically low, warning about action happening now
+#: plugins/power/gsd-power-manager.c:969
 msgid "Battery is Empty"
 msgstr "Baterija ir tukša"
 
-#. TRANSLATORS: notification body, the battery of this laptop/tablet/phone is critically low, warning about action about to happen
-#. TRANSLATORS: notification body, an Uninterruptible Power Supply (UPS) is critically low, warning about action about to happen
-#: plugins/power/gsd-power-manager.c:955 plugins/power/gsd-power-manager.c:975
+#. TRANSLATORS: notification body, the battery of this laptop/tablet/phone is
+#. critically low, warning about action about to happen
+#. TRANSLATORS: notification body, an Uninterruptible Power Supply (UPS) is
+#. critically low, warning about action about to happen
+#: plugins/power/gsd-power-manager.c:976 plugins/power/gsd-power-manager.c:996
 msgid "This device is about to hibernate"
-msgstr "Šī ierīce tūlīt iemigs"
+msgstr "Šī ierīce tūlīt tiks hibernēta"
 
-#: plugins/power/gsd-power-manager.c:957 plugins/power/gsd-power-manager.c:977
+#: plugins/power/gsd-power-manager.c:978 plugins/power/gsd-power-manager.c:998
 msgid "This device is about to shutdown"
 msgstr "Šī ierīce tūlīt izslēgsies"
 
-#. TRANSLATORS: notification title, an Uninterruptible Power Supply (UPS) is critically low, warning about action about to happen
-#: plugins/power/gsd-power-manager.c:968
+#. TRANSLATORS: notification title, an Uninterruptible Power Supply (UPS) is
+#. critically low, warning about action about to happen
+#: plugins/power/gsd-power-manager.c:989
 msgid "UPS is Empty"
 msgstr "UPS ir tukšs"
 
 #. TRANSLATORS: this is the sound description
-#: plugins/power/gsd-power-manager.c:1494
+#: plugins/power/gsd-power-manager.c:1634
 msgid "Lid has been opened"
 msgstr "Vāks tika atvērts"
 
 #. TRANSLATORS: this is the sound description
-#: plugins/power/gsd-power-manager.c:1528
+#: plugins/power/gsd-power-manager.c:1672
 msgid "Lid has been closed"
 msgstr "Vāks tika aizvērts"
 
 #. TRANSLATORS: this is the sound description
-#: plugins/power/gsd-power-manager.c:2178
+#: plugins/power/gsd-power-manager.c:2348
 msgid "On battery power"
 msgstr "Izmanto baterijas strāvu"
 
 #. TRANSLATORS: this is the sound description
-#: plugins/power/gsd-power-manager.c:2183
+#: plugins/power/gsd-power-manager.c:2353
 msgid "On AC power"
 msgstr "Izmanto maiņstrāvu"
 
-#: plugins/power/gsd-power-manager.c:2452
-msgid "Automatic logout"
-msgstr "Automātiskā izrakstīšanās"
+#: plugins/power/gsd-power-manager.c:2621
+msgid "Automatic Logout"
+msgstr "Automātiska izrakstīšanās"
 
-#: plugins/power/gsd-power-manager.c:2452
-msgid "You will soon log out because of inactivity."
-msgstr "Jūs drīz tiksiet izrakstīti dēļ aktivitātes trūkuma."
+#: plugins/power/gsd-power-manager.c:2621
+msgid "You will soon log out because of inactivity"
+msgstr "Drīz notiks izrakstīšanās neaktivitātes dēļ"
 
-#: plugins/power/gsd-power-manager.c:2457
-msgid "Automatic suspend"
-msgstr "Automātiski iesnaudināt"
+#: plugins/power/gsd-power-manager.c:2626
+msgid "Automatic Suspend"
+msgstr "Automātiska iesnaudināšana"
 
-#: plugins/power/gsd-power-manager.c:2457
-#: plugins/power/gsd-power-manager.c:2462
-msgid "Suspending soon because of inactivity."
-msgstr "Drīz iesnaudīsies dēļ aktivitātes trūkuma."
+#: plugins/power/gsd-power-manager.c:2626
+#: plugins/power/gsd-power-manager.c:2631
+msgid "Suspending soon because of inactivity"
+msgstr "Drīz notiks iesnaudināšana neaktivitātes dēļ"
 
-#: plugins/power/gsd-power-manager.c:2462
-msgid "Automatic hibernation"
-msgstr "Automātiski iemidzināt"
-
-#. SECURITY:
-#. - A normal active user on the local machine does not need permission
-#. to change the backlight brightness.
-#: plugins/power/org.gnome.settings-daemon.plugins.power.policy.in.in:21
-msgid "Modify the laptop brightness"
-msgstr "Mainīt klēpjdatora gaišumu"
-
-#: plugins/power/org.gnome.settings-daemon.plugins.power.policy.in.in:22
-msgid "Authentication is required to modify the laptop brightness"
-msgstr "Nepieciešama autentifikācija, lai mainītu klēpjdatora gaišumu"
+#: plugins/power/gsd-power-manager.c:2631
+msgid "Automatic Hibernation"
+msgstr "Automātiska hibernācija"
 
 #. Translators: We are configuring new printer
-#: plugins/print-notifications/gsd-printer.c:890
+#: plugins/print-notifications/gsd-printer.c:924
 msgid "Configuring new printer"
 msgstr "Konfigurē jauno printeri"
 
 #. Translators: Just wait
-#: plugins/print-notifications/gsd-printer.c:892
+#: plugins/print-notifications/gsd-printer.c:926
 msgid "Please wait…"
 msgstr "Lūdzu, uzgaidiet…"
 
 #. Translators: We have no driver installed for this printer
-#: plugins/print-notifications/gsd-printer.c:919
+#: plugins/print-notifications/gsd-printer.c:953
 msgid "Missing printer driver"
-msgstr "Trūkst printera draiveru"
+msgstr "Trūkst printera draivera"
 
 #. Translators: We have no driver installed for the device
-#: plugins/print-notifications/gsd-printer.c:928
+#: plugins/print-notifications/gsd-printer.c:962
 #, c-format
 msgid "No printer driver for %s."
-msgstr "“%s” nav printera draivera"
+msgstr "Ierīcei „%s” nav printera draivera."
 
 #. Translators: We have no driver installed for this printer
-#: plugins/print-notifications/gsd-printer.c:933
+#: plugins/print-notifications/gsd-printer.c:967
 msgid "No driver for this printer."
 msgstr "Šim printerim nav draivera."
 
-#: plugins/print-notifications/gsd-printer.c:1031
+#: plugins/print-notifications/gsd-printer.c:1065
 #: plugins/print-notifications/gsd-print-notifications-manager.c:318
-#: plugins/print-notifications/gsd-print-notifications-manager.c:566
-#: plugins/print-notifications/gsd-print-notifications-manager.c:949
-#: plugins/print-notifications/gsd-print-notifications-manager.c:1040
-#: plugins/print-notifications/gsd-print-notifications-manager.c:1084
+#: plugins/print-notifications/gsd-print-notifications-manager.c:570
+#: plugins/print-notifications/gsd-print-notifications-manager.c:953
+#: plugins/print-notifications/gsd-print-notifications-manager.c:1044
+#: plugins/print-notifications/gsd-print-notifications-manager.c:1088
 msgid "Printers"
 msgstr "Printeri"
 
@@ -2539,261 +2579,281 @@ msgstr "Printeri"
 #: plugins/print-notifications/gsd-print-notifications-manager.c:402
 #, c-format
 msgid "Printer “%s” is low on toner."
-msgstr "Printerim “%s” ir atlicis maz tonera."
+msgstr "Printerim „%s” ir atlicis maz tonera."
 
-#. Translators: The printer has no toner left (same as in system-config-printer)
+#. Translators: The printer has no toner left (same as in system-config-
+#. printer)
 #: plugins/print-notifications/gsd-print-notifications-manager.c:406
 #, c-format
 msgid "Printer “%s” has no toner left."
-msgstr "Printerim “%s” vairs nav tonera."
+msgstr "Printerim „%s” vairs nav tonera."
 
-#. Translators: The printer is in the process of connecting to a shared network output device (same as in system-config-printer)
+#. Translators: The printer is in the process of connecting to a shared
+#. network output device (same as in system-config-printer)
 #: plugins/print-notifications/gsd-print-notifications-manager.c:410
 #, c-format
 msgid "Printer “%s” may not be connected."
-msgstr "Printeris “%s” var nebūt pievienots."
+msgstr "Printeris „%s” var nebūt pievienots."
 
-#. Translators: One or more covers on the printer are open (same as in system-config-printer)
+#. Translators: One or more covers on the printer are open (same as in system-
+#. config-printer)
 #: plugins/print-notifications/gsd-print-notifications-manager.c:414
 #, c-format
 msgid "The cover is open on printer “%s”."
-msgstr "Printera “%s” vāks ir atvērts."
+msgstr "Printera „%s” vāks ir atvērts."
 
-#. Translators: A filter or backend is not installed (same as in system-config-printer)
+#. Translators: A filter or backend is not installed (same as in system-
+#. config-printer)
 #: plugins/print-notifications/gsd-print-notifications-manager.c:418
 #, c-format
 msgid "There is a missing print filter for printer “%s”."
-msgstr "Printerim “%s” trūkst printera filtra."
+msgstr "Printerim „%s” trūkst drukas filtra."
 
-#. Translators: One or more doors on the printer are open (same as in system-config-printer)
+#. Translators: One or more doors on the printer are open (same as in system-
+#. config-printer)
 #: plugins/print-notifications/gsd-print-notifications-manager.c:423
 #, c-format
 msgid "The door is open on printer “%s”."
-msgstr "Printera “%s” durvis ir atvērtas."
+msgstr "Printera „%s” durvis ir atvērtas."
 
 #. Translators: "marker" is one color bin of the printer
 #: plugins/print-notifications/gsd-print-notifications-manager.c:427
 #, c-format
 msgid "Printer “%s” is low on a marker supply."
-msgstr "Printerim “%s” ir atlicis maz krāsas."
+msgstr "Printerim „%s” ir atlicis maz krāsas."
 
 #. Translators: "marker" is one color bin of the printer
 #: plugins/print-notifications/gsd-print-notifications-manager.c:431
 #, c-format
 msgid "Printer “%s” is out of a marker supply."
-msgstr "Printerim “%s” vairs nav krāsas."
+msgstr "Printerim „%s” vairs nav krāsas."
 
-#. Translators: At least one input tray is low on media (same as in system-config-printer)
+#. Translators: At least one input tray is low on media (same as in system-
+#. config-printer)
 #: plugins/print-notifications/gsd-print-notifications-manager.c:435
 #, c-format
 msgid "Printer “%s” is low on paper."
-msgstr "Printerim “%s” ir maz papīra."
+msgstr "Printerim „%s” ir maz papīra."
 
-#. Translators: At least one input tray is empty (same as in system-config-printer)
+#. Translators: At least one input tray is empty (same as in system-config-
+#. printer)
 #: plugins/print-notifications/gsd-print-notifications-manager.c:439
 #, c-format
 msgid "Printer “%s” is out of paper."
-msgstr "Printerim “%s” vairs nav papīra."
+msgstr "Printerim „%s” vairs nav papīra."
 
 #. Translators: The printer is offline (same as in system-config-printer)
 #: plugins/print-notifications/gsd-print-notifications-manager.c:443
 #, c-format
 msgid "Printer “%s” is currently off-line."
-msgstr "Printeris “%s” šobrīd ir atslēgts."
+msgstr "Printeris „%s” šobrīd ir bezsaistē."
 
-#. Translators: The printer has detected an error (same as in system-config-printer)
+#. Translators: The printer has detected an error (same as in system-config-
+#. printer)
 #: plugins/print-notifications/gsd-print-notifications-manager.c:447
 #, c-format
 msgid "There is a problem on printer “%s”."
-msgstr "Ar printeri “%s” ir kāda problēma."
+msgstr "Ar printeri „%s” ir kāda problēma."
 
-#. Translators: The printer has a job to print but the printer needs authentication to continue with the print
-#: plugins/print-notifications/gsd-print-notifications-manager.c:559
+#. Translators: The printer has a job to print but the printer needs
+#. authentication to continue with the print
+#: plugins/print-notifications/gsd-print-notifications-manager.c:563
 #, c-format
 msgid "%s Requires Authentication"
 msgstr "%s pieprasa autentificēšanos"
 
 #. Translators: A printer needs credentials to continue printing a job
-#: plugins/print-notifications/gsd-print-notifications-manager.c:561
+#: plugins/print-notifications/gsd-print-notifications-manager.c:565
 #, c-format
 msgid "Credentials required in order to print"
 msgstr "Nepieciešami akreditācijas dati, lai varētu drukāt"
 
 #. Translators: The printer is low on toner (same as in system-config-printer)
-#: plugins/print-notifications/gsd-print-notifications-manager.c:628
+#: plugins/print-notifications/gsd-print-notifications-manager.c:632
 msgid "Toner low"
 msgstr "Maz tonera"
 
-#. Translators: The printer has no toner left (same as in system-config-printer)
-#: plugins/print-notifications/gsd-print-notifications-manager.c:630
+#. Translators: The printer has no toner left (same as in system-config-
+#. printer)
+#: plugins/print-notifications/gsd-print-notifications-manager.c:634
 msgid "Toner empty"
 msgstr "Tonera nav"
 
-#. Translators: The printer is in the process of connecting to a shared network output device (same as in system-config-printer)
-#: plugins/print-notifications/gsd-print-notifications-manager.c:632
+#. Translators: The printer is in the process of connecting to a shared
+#. network output device (same as in system-config-printer)
+#: plugins/print-notifications/gsd-print-notifications-manager.c:636
 msgid "Not connected?"
 msgstr "Nav savienots?"
 
-#. Translators: One or more covers on the printer are open (same as in system-config-printer)
-#: plugins/print-notifications/gsd-print-notifications-manager.c:634
+#. Translators: One or more covers on the printer are open (same as in system-
+#. config-printer)
+#: plugins/print-notifications/gsd-print-notifications-manager.c:638
 msgid "Cover open"
 msgstr "Atvērts vāks"
 
-#. Translators: A filter or backend is not installed (same as in system-config-printer)
-#: plugins/print-notifications/gsd-print-notifications-manager.c:636
+#. Translators: A filter or backend is not installed (same as in system-
+#. config-printer)
+#: plugins/print-notifications/gsd-print-notifications-manager.c:640
 msgid "Printer configuration error"
 msgstr "Printera konfigurācijas kļūda"
 
-#. Translators: One or more doors on the printer are open (same as in system-config-printer)
-#: plugins/print-notifications/gsd-print-notifications-manager.c:638
+#. Translators: One or more doors on the printer are open (same as in system-
+#. config-printer)
+#: plugins/print-notifications/gsd-print-notifications-manager.c:642
 msgid "Door open"
-msgstr "Durvis atvērs"
+msgstr "Durvis atvērtas"
 
 #. Translators: "marker" is one color bin of the printer
-#: plugins/print-notifications/gsd-print-notifications-manager.c:640
+#: plugins/print-notifications/gsd-print-notifications-manager.c:644
 msgid "Marker supply low"
 msgstr "Maz krāsas"
 
 #. Translators: "marker" is one color bin of the printer
-#: plugins/print-notifications/gsd-print-notifications-manager.c:642
+#: plugins/print-notifications/gsd-print-notifications-manager.c:646
 msgid "Out of a marker supply"
 msgstr "Beigusies krāsa"
 
-#. Translators: At least one input tray is low on media (same as in system-config-printer)
-#: plugins/print-notifications/gsd-print-notifications-manager.c:644
+#. Translators: At least one input tray is low on media (same as in system-
+#. config-printer)
+#: plugins/print-notifications/gsd-print-notifications-manager.c:648
 msgid "Paper low"
-msgstr "Maz paīra"
+msgstr "Maz papīra"
 
-#. Translators: At least one input tray is empty (same as in system-config-printer)
-#: plugins/print-notifications/gsd-print-notifications-manager.c:646
+#. Translators: At least one input tray is empty (same as in system-config-
+#. printer)
+#: plugins/print-notifications/gsd-print-notifications-manager.c:650
 msgid "Out of paper"
 msgstr "Beidzies papīrs"
 
 #. Translators: The printer is offline (same as in system-config-printer)
-#: plugins/print-notifications/gsd-print-notifications-manager.c:648
+#: plugins/print-notifications/gsd-print-notifications-manager.c:652
 msgid "Printer off-line"
-msgstr "Printeris atslēgts"
+msgstr "Printeris bezsaistē"
 
-#. Translators: The printer has detected an error (same as in system-config-printer)
+#. Translators: The printer has detected an error (same as in system-config-
+#. printer)
 #. Translators: This is a title of an error notification for a printer
-#: plugins/print-notifications/gsd-print-notifications-manager.c:650
-#: plugins/print-notifications/gsd-print-notifications-manager.c:1026
+#: plugins/print-notifications/gsd-print-notifications-manager.c:654
+#: plugins/print-notifications/gsd-print-notifications-manager.c:1030
 msgid "Printer error"
 msgstr "Printera kļūda"
 
 #. Translators: New printer has been added
-#: plugins/print-notifications/gsd-print-notifications-manager.c:699
+#: plugins/print-notifications/gsd-print-notifications-manager.c:703
 msgid "Printer added"
 msgstr "Printeris pievienots"
 
 #. Translators: A print job has been stopped
-#: plugins/print-notifications/gsd-print-notifications-manager.c:716
-#: plugins/print-notifications/gsd-print-notifications-manager.c:754
+#: plugins/print-notifications/gsd-print-notifications-manager.c:720
+#: plugins/print-notifications/gsd-print-notifications-manager.c:758
 msgctxt "print job state"
 msgid "Printing stopped"
 msgstr "Drukāšana apturēta"
 
 #. Translators: "print-job xy" on a printer
-#: plugins/print-notifications/gsd-print-notifications-manager.c:718
-#: plugins/print-notifications/gsd-print-notifications-manager.c:724
-#: plugins/print-notifications/gsd-print-notifications-manager.c:730
-#: plugins/print-notifications/gsd-print-notifications-manager.c:736
-#: plugins/print-notifications/gsd-print-notifications-manager.c:748
-#: plugins/print-notifications/gsd-print-notifications-manager.c:756
-#: plugins/print-notifications/gsd-print-notifications-manager.c:764
-#: plugins/print-notifications/gsd-print-notifications-manager.c:772
-#: plugins/print-notifications/gsd-print-notifications-manager.c:780
-#: plugins/print-notifications/gsd-print-notifications-manager.c:804
+#: plugins/print-notifications/gsd-print-notifications-manager.c:722
+#: plugins/print-notifications/gsd-print-notifications-manager.c:728
+#: plugins/print-notifications/gsd-print-notifications-manager.c:734
+#: plugins/print-notifications/gsd-print-notifications-manager.c:740
+#: plugins/print-notifications/gsd-print-notifications-manager.c:752
+#: plugins/print-notifications/gsd-print-notifications-manager.c:760
+#: plugins/print-notifications/gsd-print-notifications-manager.c:768
+#: plugins/print-notifications/gsd-print-notifications-manager.c:776
+#: plugins/print-notifications/gsd-print-notifications-manager.c:784
+#: plugins/print-notifications/gsd-print-notifications-manager.c:808
 #, c-format
 msgctxt "print job"
 msgid "“%s” on %s"
-msgstr "“%s” uz %s"
+msgstr "„%s” printerī %s"
 
 #. Translators: A print job has been cancelled
-#: plugins/print-notifications/gsd-print-notifications-manager.c:722
-#: plugins/print-notifications/gsd-print-notifications-manager.c:762
-#| msgctxt "print job state"
-#| msgid "Printing canceled"
+#: plugins/print-notifications/gsd-print-notifications-manager.c:726
+#: plugins/print-notifications/gsd-print-notifications-manager.c:766
 msgctxt "print job state"
 msgid "Printing cancelled"
-msgstr "Drukāšanas atcelta"
-
-#. Translators: A print job has been aborted
-#: plugins/print-notifications/gsd-print-notifications-manager.c:728
-#: plugins/print-notifications/gsd-print-notifications-manager.c:770
-msgctxt "print job state"
-msgid "Printing aborted"
 msgstr "Drukāšana atcelta"
 
+#. Translators: A print job has been aborted
+#: plugins/print-notifications/gsd-print-notifications-manager.c:732
+#: plugins/print-notifications/gsd-print-notifications-manager.c:774
+msgctxt "print job state"
+msgid "Printing aborted"
+msgstr "Drukāšana pārtraukta"
+
 #. Translators: A print job has been completed
-#: plugins/print-notifications/gsd-print-notifications-manager.c:734
-#: plugins/print-notifications/gsd-print-notifications-manager.c:778
+#: plugins/print-notifications/gsd-print-notifications-manager.c:738
+#: plugins/print-notifications/gsd-print-notifications-manager.c:782
 msgctxt "print job state"
 msgid "Printing completed"
 msgstr "Drukāšana pabeigta"
 
 #. Translators: A job is printing
-#: plugins/print-notifications/gsd-print-notifications-manager.c:746
-#: plugins/print-notifications/gsd-print-notifications-manager.c:802
+#: plugins/print-notifications/gsd-print-notifications-manager.c:750
+#: plugins/print-notifications/gsd-print-notifications-manager.c:806
 msgctxt "print job state"
 msgid "Printing"
 msgstr "Drukā"
 
 #. Translators: This is a title of a report notification for a printer
-#: plugins/print-notifications/gsd-print-notifications-manager.c:1020
+#: plugins/print-notifications/gsd-print-notifications-manager.c:1024
 msgid "Printer report"
 msgstr "Printera atskaite"
 
 #. Translators: This is a title of a warning notification for a printer
-#: plugins/print-notifications/gsd-print-notifications-manager.c:1023
+#: plugins/print-notifications/gsd-print-notifications-manager.c:1027
 msgid "Printer warning"
 msgstr "Printera brīdinājums"
 
-#. Translators: "Printer 'MyPrinterName': 'Description of the report/warning/error from a PPD file'."
-#: plugins/print-notifications/gsd-print-notifications-manager.c:1033
+#. Translators: "Printer 'MyPrinterName': 'Description of the
+#. report/warning/error from a PPD file'."
+#: plugins/print-notifications/gsd-print-notifications-manager.c:1037
 #, c-format
 msgid "Printer “%s”: “%s”."
-msgstr "Printeris “%s”: “%s”."
+msgstr "Printeris „%s”: „%s”."
 
 #: plugins/smartcard/gsd-smartcard-service.c:279
 msgid "User was not logged in with smartcard."
-msgstr "Lietotājs neierakstījās ar viedkarti."
+msgstr "Lietotājs nebija pierakstījies ar viedkarti."
 
-#: plugins/usb-protection/gsd-usb-protection-manager.c:412
+#: plugins/usb-protection/gsd-usb-protection-manager.c:355
 msgid "USB Protection"
 msgstr "USB aizsardzība"
 
-#: plugins/usb-protection/gsd-usb-protection-manager.c:541
+#: plugins/usb-protection/gsd-usb-protection-manager.c:482
 msgid "New USB device"
 msgstr "Jauna USB ierīce"
 
-#: plugins/usb-protection/gsd-usb-protection-manager.c:542
+#: plugins/usb-protection/gsd-usb-protection-manager.c:483
 msgid ""
-"New device has been detected while the session was not locked. If you did "
-"not plug anything, check your system for any suspicious device."
+"New USB device has been activated while the session was not locked. If you "
+"did not intend to insert any device, check your system for any suspicious "
+"gadgets and remove them."
 msgstr ""
-"Tika atklāta jauna ierīce kamēr sesija nebija nobloķēta. Ja jūs neko "
-"nepievienojāt, pārbaudiet, vai pie datora nav pievienotas aizdomīgas ierīces."
+"Kamēr sesija nebija slēgta, tika aktivizēta jauna USB ierīce. Ja nekas "
+"netika apzināti ievietots, pārbaudiet, vai datoram nav pievienotas "
+"aizdomīgas ierīces, un atvienojiet tās."
 
-#: plugins/usb-protection/gsd-usb-protection-manager.c:684
+#: plugins/usb-protection/gsd-usb-protection-manager.c:507
+#: plugins/usb-protection/gsd-usb-protection-manager.c:551
 msgid "New device detected"
 msgstr "Atklāta jauna ierīce"
 
-#: plugins/usb-protection/gsd-usb-protection-manager.c:685
+#: plugins/usb-protection/gsd-usb-protection-manager.c:508
+#: plugins/usb-protection/gsd-usb-protection-manager.c:552
 msgid ""
 "Either one of your existing devices has been reconnected or a new one has "
-"been plugged in. If you did not do it, check your system for any suspicious "
+"been inserted. If you did not do it, check your system for any suspicious "
 "device."
 msgstr ""
-"Vai nu kāda no esošajām ierīcēm ir atkal pievienota, vai arī ir pievienota "
-"jauna ierīce. Ja jūs to neizdarījāt, pārbaudiet, vai pie datora ir "
-"pievienota aizdomīga ierīce."
+"Vai nu kāda no esošajām ierīcēm ir atkal pievienota, vai arī ievietota jauna "
+"ierīce. Ja to neizdarījāt, pārbaudiet, vai datoram nav pievienota aizdomīga "
+"ierīce."
 
-#: plugins/usb-protection/gsd-usb-protection-manager.c:692
+#: plugins/usb-protection/gsd-usb-protection-manager.c:518
 msgid "Reconnect USB device"
 msgstr "Atkal savienot USB ierīci"
 
-#: plugins/usb-protection/gsd-usb-protection-manager.c:693
+#: plugins/usb-protection/gsd-usb-protection-manager.c:519
 msgid ""
 "New device has been detected while you were away. Please disconnect and "
 "reconnect the device to start using it."
@@ -2801,50 +2861,27 @@ msgstr ""
 "Kamēr nebijāt klāt, tika atklāta jauna ierīce. Lūdzu, atvienojiet un no "
 "jauna pievienojiet to ierīci, lai sāktu to izmantot."
 
-#: plugins/usb-protection/gsd-usb-protection-manager.c:699
-#: plugins/usb-protection/gsd-usb-protection-manager.c:726
+#: plugins/usb-protection/gsd-usb-protection-manager.c:562
+#: plugins/usb-protection/gsd-usb-protection-manager.c:572
 msgid "USB device blocked"
 msgstr "USB ierīce ir bloķēta"
 
-#: plugins/usb-protection/gsd-usb-protection-manager.c:700
+#: plugins/usb-protection/gsd-usb-protection-manager.c:563
+msgid ""
+"The new inserted device has been blocked because the USB protection is "
+"active. If you want to activate the device, disable the USB protection and "
+"re-insert the device."
+msgstr ""
+"Ievietotā ierīce ir bloķēta, jo ir ieslēgta USB aizsardzība. Ja vēlaties "
+"aktivizēt ierīci, izslēdziet USB aizsardzību un ievietojiet ierīci vēlreiz."
+
+#: plugins/usb-protection/gsd-usb-protection-manager.c:573
 msgid ""
 "New device has been detected while you were away. It has been blocked "
 "because the USB protection is active."
 msgstr ""
 "Kamēr nebijāt klāt, tika atklāta jauna ierīce. Tā ir bloķēta, jo ir ieslēgta "
 "USB aizsardzība."
-
-#: plugins/usb-protection/gsd-usb-protection-manager.c:727
-msgid ""
-"The new inserted device has been blocked because the USB protection is "
-"active. If you want to activate the device, disable the USB protection and "
-"re-plug the device."
-msgstr ""
-"Ievietotā ierīce ir bloķēta, jo ir ieslēgta USB aizsardzība. Ja vēlaties "
-"aktivizēt ierīci, izslēdziet USB aizsardzību un atkal pievienojiet ierīci."
-
-#. SECURITY:
-#. - A normal active user on the local machine does not need permission
-#. to change the LED setting for a Wacom tablet
-#: plugins/wacom/org.gnome.settings-daemon.plugins.wacom.policy.in.in:20
-msgid "Modify the lit LED for a Wacom tablet"
-msgstr "Mainīt ieslēgtās LED gaismas Wacom planšetē"
-
-#: plugins/wacom/org.gnome.settings-daemon.plugins.wacom.policy.in.in:21
-msgid "Authentication is required to modify the lit LED for a Wacom tablet"
-msgstr ""
-"Nepieciešama autentifikācija, lai mainītu LED apgaismojumu Wacom planšetei"
-
-#. SECURITY:
-#. - A normal active user on the local machine does not need permission
-#. to change the OLED images for a Wacom tablet
-#: plugins/wacom/org.gnome.settings-daemon.plugins.wacom.policy.in.in:35
-msgid "Modify the OLED image for a Wacom tablet"
-msgstr "Mainīt OLED attēlu Wacom planšetei"
-
-#: plugins/wacom/org.gnome.settings-daemon.plugins.wacom.policy.in.in:36
-msgid "Authentication is required to modify the OLED image for a Wacom tablet"
-msgstr "Nepieciešama autentifikācija, lai mainītu OLED attēlu Wacom planšetei"
 
 #: plugins/wwan/cc-wwan-errors-private.h:40
 msgid "Phone failure"
@@ -2880,7 +2917,7 @@ msgstr "SIM kļūme"
 
 #: plugins/wwan/cc-wwan-errors-private.h:52
 msgid "SIM busy"
-msgstr "SIM ir aizņemts"
+msgstr "SIM karte ir aizņemta"
 
 #: plugins/wwan/cc-wwan-errors-private.h:53
 msgid "SIM wrong"
@@ -2908,240 +2945,72 @@ msgstr "Darbība ir atcelta"
 
 #: plugins/wwan/cc-wwan-errors-private.h:94
 msgid "Access denied"
-msgstr "Piekļuve atteikta"
+msgstr "Piekļuve liegta"
 
 #: plugins/wwan/cc-wwan-errors-private.h:103
 msgid "Unknown Error"
 msgstr "Nezināma kļūda"
 
-#: plugins/wwan/gsd-wwan-manager.c:121
+#: plugins/wwan/gsd-wwan-manager.c:118
 msgid "New PIN for SIM"
 msgstr "SIM jaunais PIN"
 
-#: plugins/wwan/gsd-wwan-manager.c:122
+#: plugins/wwan/gsd-wwan-manager.c:119
 msgid "Set"
 msgstr "Iestatīt"
 
-#: plugins/wwan/gsd-wwan-manager.c:124
+#: plugins/wwan/gsd-wwan-manager.c:121
 msgid "Unlock SIM card"
 msgstr "Atbloķēt SIM karti"
 
-#: plugins/wwan/gsd-wwan-manager.c:125
+#: plugins/wwan/gsd-wwan-manager.c:122
 msgid "Unlock"
 msgstr "Atbloķēt"
 
-#: plugins/wwan/gsd-wwan-manager.c:128
+#: plugins/wwan/gsd-wwan-manager.c:125
 msgid "Cancel"
 msgstr "Atcelt"
 
-#: plugins/wwan/gsd-wwan-manager.c:133
+#: plugins/wwan/gsd-wwan-manager.c:130
 #, c-format
 msgid "Please provide a new PIN for SIM card %s"
 msgstr "Lūdzu, norādiet SIM kartes %s jauno PIN"
 
-#: plugins/wwan/gsd-wwan-manager.c:135
+#: plugins/wwan/gsd-wwan-manager.c:132
 msgid "Enter a New PIN to unlock your SIM card"
 msgstr "Ievadiet jauno PIN, lai atbloķētu SIM karti"
 
-#: plugins/wwan/gsd-wwan-manager.c:137
+#: plugins/wwan/gsd-wwan-manager.c:134
 #, c-format
 msgid "Please provide the PIN for SIM card %s"
 msgstr "Lūdzu, norādiet PIN SIM kartei %s"
 
-#: plugins/wwan/gsd-wwan-manager.c:139
+#: plugins/wwan/gsd-wwan-manager.c:136
 msgid "Enter PIN to unlock your SIM card"
 msgstr "Ievadiet PIN, lai atbloķētu SIM karti"
 
-#: plugins/wwan/gsd-wwan-manager.c:142
+#: plugins/wwan/gsd-wwan-manager.c:139
 #, c-format
 msgid "Please provide the PUK for SIM card %s"
 msgstr "Lūdzu, norādiet PUK SIM kartei %s"
 
-#: plugins/wwan/gsd-wwan-manager.c:144
+#: plugins/wwan/gsd-wwan-manager.c:141
 msgid "Enter PUK to unlock your SIM card"
 msgstr "Ievadiet PUK, lai atbloķētu SIM karti"
 
 #. msg is already localised
-#: plugins/wwan/gsd-wwan-manager.c:160
+#: plugins/wwan/gsd-wwan-manager.c:157
 #, c-format
 msgid "%2$s. You have %1$u try left"
 msgid_plural "%2$s. You have %1$u tries left"
-msgstr[0] "%2$s. Jums ir atlicis %1$u mēģinājums"
-msgstr[1] "%2$s. Jums ir atlikuši %1$u mēģinājumi"
+msgstr[0] "%2$s. Jums ir atlicis %1$u mēģinājumu"
+msgstr[1] "%2$s. Jums ir atlicis %1$u mēģinājums"
 msgstr[2] "%2$s. Jums ir atlikuši %1$u mēģinājumi"
 
-#: plugins/wwan/gsd-wwan-manager.c:164
+#: plugins/wwan/gsd-wwan-manager.c:161
 #, c-format
 msgid "You have %u try left"
 msgid_plural "You have %u tries left"
-msgstr[0] "Jums ir atlicis %u mēģinājums"
-msgstr[1] "Jums ir atlikuši %u mēģinājumi"
+msgstr[0] "Jums ir atlicis %u mēģinājumu"
+msgstr[1] "Jums ir atlicis %u mēģinājums"
 msgstr[2] "Jums ir atlikuši %u mēģinājumi"
-
-#, c-format
-#~ msgid "Approximately %s remaining (%.0f%%)"
-#~ msgstr "Atlicis apmēram %s (%.0f%%)"
-
-#, c-format
-#~ msgid "Approximately %s of remaining UPS backup power (%.0f%%)"
-#~ msgstr "Ir atlicis apmēram %s no UPS strāvas (%.1f%%)"
-
-#~ msgid "Battery critically low"
-#~ msgstr "Baterija ir tukša"
-
-#, c-format
-#~ msgid "Hibernating soon unless plugged in."
-#~ msgstr "Drīz iemigs, ja vien nepieslēgsiet strāvas vadu."
-
-#, c-format
-#~ msgid "Shutting down soon unless plugged in."
-#~ msgstr "Drīz izslēgsies, ja vien nepieslēgsiet strāvas vadu."
-
-#~ msgid "UPS critically low"
-#~ msgstr "UPS ir tukšs"
-
-#, c-format
-#~ msgid ""
-#~ "Approximately %s of remaining UPS power (%.0f%%). Restore AC power to "
-#~ "your computer to avoid losing data."
-#~ msgstr ""
-#~ "Atlicis apmēram %s no UPS jaudas (%.0f%%). Atjaunojiet maiņstrāvas "
-#~ "padevi, lai nezaudētu datus."
-
-#~ msgid ""
-#~ "The battery is below the critical level and this computer is about to "
-#~ "hibernate."
-#~ msgstr ""
-#~ "Baterija enerģija ir zem kritiskā līmeņa un šis dators drīzumā sastings."
-
-#~ msgid ""
-#~ "The battery is below the critical level and this computer is about to "
-#~ "shutdown."
-#~ msgstr ""
-#~ "Baterija enerģija ir zem kritiskā līmeņa un šis dators drīz izslēgsies."
-
-#~ msgid ""
-#~ "UPS is below the critical level and this computer is about to hibernate."
-#~ msgstr "UPS enerģija ir zem kritiskā līmeņa, šis dators drīzumā sastings."
-
-#~ msgid ""
-#~ "UPS is below the critical level and this computer is about to shutdown."
-#~ msgstr "UPS enerģija ir zem kritiskā līmeņa un šis dators drīz izslēgsies."
-
-#~ msgid "Take a screenshot"
-#~ msgstr "Uzņemt ekrānattēlu"
-
-#~ msgid "Binding to take a screenshot."
-#~ msgstr "Sasaiste, lai uzņemtu ekrānattēlu."
-
-#~ msgid "Take a screenshot of a window"
-#~ msgstr "Uzņemt loga ekrānattēlu"
-
-#~ msgid "Binding to take a screenshot of a window."
-#~ msgstr "Sasaiste, lai uzņemtu loga ekrānattēlu."
-
-#~ msgid "Take a screenshot of an area"
-#~ msgstr "Uzņemt ekrāna daļas attēlu"
-
-#~ msgid "Binding to take a screenshot of an area."
-#~ msgstr "Sasaiste, lai uzņemtu ekrāna daļas attēlu."
-
-#~ msgid "Copy a screenshot to clipboard"
-#~ msgstr "Kopēt ekrānuzņēmumu uz starpliktuvi"
-
-#~ msgid "Binding to copy a screenshot to clipboard."
-#~ msgstr "Sasaiste, lai iekopētu ekrānattēlu starpliktuvē."
-
-#~ msgid "Copy a screenshot of a window to clipboard"
-#~ msgstr "Kopēt loga ekrānuzņēmumu uz starpliktuvi"
-
-#~ msgid "Binding to copy a screenshot of a window to clipboard."
-#~ msgstr "Sasaiste, lai iekopētu loga ekrānattēlu starpliktuvē."
-
-#~ msgid "Copy a screenshot of an area to clipboard"
-#~ msgstr "Kopēt ekrāna daļas attēlu uz starpliktuvi"
-
-#~ msgid "Binding to copy a screenshot of an area to clipboard."
-#~ msgstr "Sasaiste, lai iekopētu ekrāna daļas attēlu starpliktuvē."
-
-#~ msgid "Record a short video of the screen"
-#~ msgstr "Ierakstīt īsu ekrāna video"
-
-#~ msgid "Binding to record a short video of the screen"
-#~ msgstr "Saistījums īsa ekrāna video ierakstīšanai"
-
-#~ msgid "Maximum length of screen recordings"
-#~ msgstr "Maksimālais ekrāna ieraksta garums"
-
-#~ msgid ""
-#~ "The maximum length of single screen cast recordings in seconds or 0 for "
-#~ "unlimited"
-#~ msgstr ""
-#~ "Maksimālais ekrāna ieraksta garums sekundēs, vai 0 neierobežotam garumam"
-
-#, no-c-format
-#~ msgid "Screencast from %d %t.webm"
-#~ msgstr "Ekrānieraksts %d %t.webm"
-
-#, c-format
-#~ msgid "Screenshot from %s"
-#~ msgstr "Ekrānattēls no %s"
-
-#~ msgid "Unable to capture a screenshot"
-#~ msgstr "Neizdevās iegūt ekrānattēlu"
-
-#~ msgid "Screenshot taken"
-#~ msgstr "Ekrānattēls uzņemts"
-
-#~ msgid "Laptop battery low"
-#~ msgstr "Klēpjdatora baterija ir gandrīz tukša"
-
-#~ msgid "Laptop battery critically low"
-#~ msgstr "Klēpjdatora baterija ir tukša"
-
-#~ msgid "NumLock state"
-#~ msgstr "NumLock stāvoklis"
-
-#~ msgid "The remembered state of the NumLock LED."
-#~ msgstr "Atcerēties NumLock LED stāvokli."
-
-#~ msgid ""
-#~ "Highlights the current location of the pointer when the Control key is "
-#~ "pressed and released."
-#~ msgstr ""
-#~ "Izceļ pašreizējo kursora atrašanās vietu, kad Ctrl taustiņš tiek "
-#~ "nospiests un atlaists."
-
-#~ msgid "Touchpad toggle"
-#~ msgstr "Skārienpaliktnis pārslēgts"
-
-#~ msgid "Lock Screen"
-#~ msgstr "Bloķēt ekrānu"
-
-#~ msgid "Help"
-#~ msgstr "Palīdzība"
-
-#~ msgid "Rewind"
-#~ msgstr "Atpakaļ"
-
-#~ msgid "Forward"
-#~ msgstr "Uz priekšu"
-
-#~ msgid "Repeat"
-#~ msgstr "Atkārtot"
-
-#~ msgid "Random Play"
-#~ msgstr "Nejauša atskaņošana"
-
-#~ msgid "Orientation Lock"
-#~ msgstr "Orientācijas slēdzis"
-
-#~ msgid "Power Off"
-#~ msgstr "Izslēgt"
-
-#~ msgid "Sleep"
-#~ msgstr "Iesnaudināt"
-
-#~ msgid "Toggle Bluetooth"
-#~ msgstr "Pārslēgt Bluetooth"
-
